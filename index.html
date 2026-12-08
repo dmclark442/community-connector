@@ -55,7 +55,6 @@ ul.clean li{margin:.25rem 0}
 .ok{display:inline-block;font-size:.75rem;font-weight:700;background:var(--g100);color:var(--g700);border:1px solid var(--g200);border-radius:999px;padding:1px 9px;white-space:nowrap}
 .finding .line{margin:.55rem 0;padding-left:2px}
 .finding .src{font-size:.85rem;word-break:break-word}
-.verse{background:var(--g50);border-left:4px solid var(--g500);border-radius:10px;padding:8px 12px;margin-top:12px;font-size:.95rem}
 .reason{background:#f7f7f2;border-radius:10px;padding:8px 12px;margin:.55rem 0;font-size:.95rem}
 .btn{display:inline-block;border:0;cursor:pointer;background:var(--g700);color:#fff;font:inherit;font-weight:600;font-size:.95rem;border-radius:999px;padding:8px 18px;text-decoration:none}
 .btn:hover{background:var(--g900);color:#fff}
@@ -96,6 +95,20 @@ footer{margin-top:40px;background:var(--g900);color:#dbeee3;padding:26px 0;font-
 footer a{color:#fff}
 details summary{cursor:pointer;font-weight:700;color:var(--g800)}
 .small{font-size:.88rem;color:var(--muted)}
+/* 7-day weather */
+.wx{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin:.4rem 0 .6rem}
+.wx .day{background:var(--g50);border:1px solid var(--line);border-radius:14px;padding:10px 6px;text-align:center}
+.wx .day.today{background:var(--g100);border-color:var(--g200)}
+.wx .dn{font-weight:700;color:var(--g900);font-size:.92rem}
+.wx .dd{font-size:.78rem;color:var(--muted)}
+.wx .ic{font-size:1.7rem;line-height:1.2;margin:4px 0 2px}
+.wx .desc{font-size:.8rem;color:var(--muted);min-height:2.3em;line-height:1.2}
+.wx .hi{font-weight:800;color:var(--ink);font-size:1.05rem}
+.wx .lo{color:var(--muted);font-weight:600}
+.wx .rain{font-size:.8rem;color:var(--teal);font-weight:600;margin-top:2px}
+@media (max-width:760px){
+  .wx{grid-template-columns:repeat(7,104px);overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+}
 @media (max-width:600px){
   body{font-size:16px}
   header.hero h1{font-size:1.8rem}
@@ -120,6 +133,7 @@ details summary{cursor:pointer;font-weight:700;color:var(--g800)}
 
 <nav class="pills" aria-label="Sections">
   <div class="wrap">
+    <a href="#weather">Weather</a>
     <a href="#profile">1 · Profile</a>
     <a href="#updates">2 · Community Updates</a>
     <a href="#meetings">3 · Meetings</a>
@@ -134,6 +148,16 @@ details summary{cursor:pointer;font-weight:700;color:var(--g800)}
 </nav>
 
 <main class="wrap">
+
+<!-- WEATHER: 7-day forecast, loaded live from Open-Meteo (free, no key). Scheduled updates do not edit this. -->
+<section id="weather">
+  <h2>This Week's Weather</h2>
+  <p class="lede">Seven-day forecast for Spartanburg. It refreshes on its own each time the page opens.</p>
+  <div class="card">
+    <div class="wx" id="wxdays" aria-live="polite"><p class="small">Loading the forecast&hellip;</p></div>
+    <p class="small">Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a>. For official watches, warnings, and advisories, see the <a href="https://forecast.weather.gov/MapClick.php?lat=34.9496&amp;lon=-81.932" target="_blank" rel="noopener">National Weather Service forecast for Spartanburg</a>.</p>
+  </div>
+</section>
 
 <!-- 1. CONNECTOR PROFILE -->
 <section id="profile">
@@ -183,7 +207,6 @@ details summary{cursor:pointer;font-weight:700;color:var(--g800)}
       <li><strong>Their reasons, too.</strong> When an official's own stated reason for a decision is on the record, we include it.</li>
       <li><strong>Religious facilities and land use.</strong> Land-use items involving religious facilities are covered on land-use grounds only. The federal Religious Land Use and Institutionalized Persons Act (RLUIPA) applies to those cases.</li>
       <li><strong>Drafts only.</strong> Records requests here are drafts. This site never sends, posts, files, or emails anything. You send it yourself.</li>
-      <li><strong>A word of Scripture.</strong> Where a Bible verse fits a finding, we add the reference with a one-line note.</li>
       <li><strong>The right door for the right need.</strong> The Mayor is for policy and council business, not routine service requests. Potholes, bills, trash, and water outages go to the MySpartanburg app or the right department.</li>
       <li><strong>Neighbors' tips are welcome, and they're private.</strong> Anything a neighbor sends is treated as a QUESTION until an official document confirms it. We never post a neighbor's words, name, or email.</li>
       <li><strong>No made-up contact details.</strong> If a phone number, email, or link could not be confirmed on an official source, it is marked <span class="chk">Still checking</span>. When in doubt, call the City switchboard at <a href="tel:+18645962000">864-596-2000</a>.</li>
@@ -195,8 +218,8 @@ details summary{cursor:pointer;font-weight:700;color:var(--g800)}
   </div>
 
   <div class="card">
-    <h3>The daily brief</h3>
-    <p>Each morning at <strong>7:00 AM Eastern Time</strong>, the Connector prepares a short brief: under 300 words, the top two topics, and one action for the week. This page shows the latest brief. (This website does not email or text anyone. It is a page you visit.)</p>
+    <h3>The brief</h3>
+    <p>On <strong>Monday, Wednesday, and Friday mornings</strong>, the Connector prepares a short brief: under 300 words, the top two topics, and one action for the week. Each brief is reviewed before it is posted, so it may appear later in the day. This page shows the latest brief. (This website does not email or text anyone. It is a page you visit.)</p>
     <details open id="brief">
       <summary>Latest brief: <span id="briefdate"></span></summary>
       <div id="briefbody"></div>
@@ -219,7 +242,6 @@ details summary{cursor:pointer;font-weight:700;color:var(--g800)}
     <p class="line"><span class="tag rec">RECORD</span>The SSSD Commission's 2026 schedule lists a meeting on Dec 8, 2026 at 200 Commerce Street, with the Commission of Public Works meeting to follow. <span class="src"><a href="https://www.spartanburgwater.org/sssd-commission" target="_blank" rel="noopener">SSSD Commission page</a></span></p>
     <p class="line"><span class="tag q">QUESTION</span>What caused the 42-inch line to fail, and whether a written after-action or root-cause report exists, was not found on Spartanburg Water's site as of Dec 8, 2026. <span class="chk">Still checking</span></p>
     <p class="small">Outage hub: <a href="https://www.spartanburgwater.org/sws-wide-water-outage-information" target="_blank" rel="noopener">Spartanburg Water outage information</a></p>
-    <div class="verse"><strong>Proverbs 27:23</strong> · Knowing the true condition of what has been entrusted to us is part of faithful care.</div>
   </article>
 
   <article class="card finding">
@@ -228,7 +250,6 @@ details summary{cursor:pointer;font-weight:700;color:var(--g800)}
     <p class="line"><span class="tag rec">RECORD</span>The FY 2026-2027 Adopted Budget lists Total General Fund $59,281,917. <span class="src"><a href="https://www.cityofspartanburg.org/DocumentCenter/View/3527/FY-2026-2027-Adopted-Budget" target="_blank" rel="noopener">FY 2026-2027 Adopted Budget (PDF)</a></span></p>
     <p class="reason"><strong>The city's stated reason:</strong> leadership described "an expanding commercial tax base carrying a larger share of the City's costs each year, reducing the tax burden on residential households." (<a href="https://www.cityofspartanburg.org/CivicAlerts.aspx?AID=105" target="_blank" rel="noopener">source</a>)</p>
     <p class="line"><span class="tag q">QUESTION</span>The exact millage number is on the budget's "Millage Ordinance" page (listed as page 78), which could not be read as text. <span class="chk">Still checking</span></p>
-    <div class="verse"><strong>Luke 14:28</strong> · Counting the cost before we build.</div>
   </article>
 
   <article class="card finding">
@@ -238,7 +259,6 @@ details summary{cursor:pointer;font-weight:700;color:var(--g800)}
     <p class="reason"><strong>The city's stated reason:</strong> the city made its last payment on an earlier hospitality tax bond in fiscal year 2025, and two other obligations end by fiscal year 2030, which "lets the City take on the new debt without affecting current programs or services." The city also stated its planning "does not rely on the Morgan Square project generating new economic activity." (<a href="https://www.cityofspartanburg.org/CivicAlerts.aspx?AID=111" target="_blank" rel="noopener">source</a>)</p>
     <p class="line"><span class="tag pat">PATTERN</span>This borrowing is repaid from the hospitality tax, not the property tax. (Based on the ordinance title and the city's release above.)</p>
     <p class="line"><span class="tag q">QUESTION</span>The Nov 9 minutes posted on the city's meeting portal are a scanned image; the "unanimous" vote comes from the city's news release. The final bond sale terms were not found as of Dec 8, 2026. <span class="chk">Still checking</span></p>
-    <div class="verse"><strong>Proverbs 22:7</strong> · Borrowing is a serious trust and deserves careful attention.</div>
   </article>
 
   <article class="card finding">
@@ -248,7 +268,6 @@ details summary{cursor:pointer;font-weight:700;color:var(--g800)}
     <p class="line"><span class="tag q">QUESTION</span>News reports say County Council passed a data center moratorium with amendments in September 2026. <span class="src"><a href="https://www.live5news.com/2026/09/22/spartanburg-county-council-passes-data-center-moratorium-with-several-amendments/" target="_blank" rel="noopener">News report (Live 5 News), not a primary document</a></span></p>
     <p class="line"><span class="tag q">QUESTION</span>News reports say that on Nov 16, 2026, County Council gave final approval to three data center development agreements (South Pine Street, 430 Jones Road, and AIB's CLT1 site at Tyger River Industrial Park) and first-reading approval to three more AIB projects (CLT2, CLT3, CLT4), which still need two more readings and public hearings. Reports differ on the vote count for the South Pine Street (Valara) agreement. <span class="src"><a href="https://www.foxcarolina.com/2026/11/18/spartanburg-co-council-gives-final-approval-3-data-center-agreements-advances-3-more/" target="_blank" rel="noopener">News report (FOX Carolina), not a primary document</a></span></p>
     <p class="line"><span class="tag q">QUESTION</span>Each council member's stated reasons, from the official minutes. <span class="chk">Still checking</span></p>
-    <div class="verse"><strong>Proverbs 15:22</strong> · Plans go better when many neighbors are heard.</div>
   </article>
 
   <article class="card finding">
@@ -257,8 +276,8 @@ details summary{cursor:pointer;font-weight:700;color:var(--g800)}
     <p class="line"><span class="tag rec">RECORD</span>Council appointed Stinson W. Ferguson as City Attorney (city news item posted July 27, 2026). <span class="src"><a href="https://www.cityofspartanburg.org/CivicAlerts.aspx?AID=107" target="_blank" rel="noopener">City news release</a></span></p>
     <p class="line"><span class="tag rec">RECORD</span>The city's Fire Services page lists Will Smart as Interim Fire Chief. <span class="src"><a href="https://www.cityofspartanburg.org/173/Fire-Services" target="_blank" rel="noopener">Fire Services page</a></span></p>
     <p class="line"><span class="tag rec">RECORD</span>The State House's "Find Your Legislator" page says "Data from the November 3, 2026 Election has not yet been updated." <span class="src"><a href="https://www.scstatehouse.gov/legislatorssearch.php" target="_blank" rel="noopener">SC Legislature, Find Your Legislator</a></span></p>
-    <p class="line"><span class="tag q">QUESTION</span>News reports say County Council Chairman Manning Lynch did not seek another term, and that the 2026 chair race went to a Republican runoff (William Crawford vs. Mike Stacy) before the November general election against Democrat Lakesa (or Lekesa) Whitner. The winner and the correct spelling are <span class="chk">Still checking</span> <span class="src"><a href="https://www.foxcarolina.com/2026/06/10/upstate-county-council-races-head-runoff-elections/" target="_blank" rel="noopener">News report (FOX Carolina), not a primary document</a></span></p>
-    <div class="verse"><strong>1 Timothy 2:1-2</strong> · We pray for those who serve in authority, especially when they are new to the work.</div>
+    <p class="line"><span class="tag rec">RECORD</span>Spartanburg County's official canvass report for the Nov 3, 2026 general election shows William Crawford (Republican) won the County Council Chair race with 67,057 votes to 51,137 for Lekesa "Kesha" Whitner (Democrat), with 311 write-in votes. <span class="src"><a href="https://www.spartanburgcounty.gov/DocumentCenter/View/107695" target="_blank" rel="noopener">Official canvass report (Spartanburg County), page 54</a></span> <span class="ok">Checked Dec 8, 2026</span></p>
+    <p class="line"><span class="tag q">QUESTION</span>News reports say County Council Chairman Manning Lynch did not seek another term, and that the 2026 Republican primary for chair went to a runoff between William Crawford and Mike Stacy. <span class="src"><a href="https://www.foxcarolina.com/2026/06/10/upstate-county-council-races-head-runoff-elections/" target="_blank" rel="noopener">News report (FOX Carolina), not a primary document</a></span></p>
   </article>
 </section>
 
@@ -311,7 +330,7 @@ details summary{cursor:pointer;font-weight:700;color:var(--g800)}
     <div class="card">
       <h3>Elections</h3>
       <p><span class="tag rec">RECORD</span>The State House site says data from the Nov 3, 2026 election has not yet been updated (<a href="https://www.scstatehouse.gov/legislatorssearch.php" target="_blank" rel="noopener">source</a>).</p>
-      <p><span class="tag q">QUESTION</span>County Council chair result; SC-4 certification; the November 2027 city election seats, date, and filing window. <span class="chk">Still checking</span></p>
+      <p><span class="tag q">QUESTION</span>SC-4 certification; the November 2027 city election seats, date, and filing window. <span class="chk">Still checking</span></p>
     </div>
     <div class="card">
       <h3>Mayor Jerome Rice</h3>
@@ -384,9 +403,9 @@ details summary{cursor:pointer;font-weight:700;color:var(--g800)}
   <div class="grid">
     <div class="card person"><span class="role">County Administrator</span><strong>B. Cole Alverson</strong><span class="chk">Still checking</span></div>
     <div class="card person"><span class="role">Clerk to Council</span><strong>Angela G. Walker</strong><span class="chk">Still checking</span></div>
-    <div class="card person"><span class="role">County Council Chair (after the 2026 election)</span><strong>Still checking</strong><span class="small">See Open Questions.</span></div>
+    <div class="card person"><span class="role">County Council Chair (elected Nov 3, 2026)</span><strong>William Crawford</strong><a href="https://www.spartanburgcounty.gov/DocumentCenter/View/107695" target="_blank" rel="noopener">Official election results</a><span class="ok">Checked Dec 8, 2026</span></div>
   </div>
-  <p class="small">These names were seen in an October 2026 county ordinance document. Please confirm on the <a href="https://www.spartanburgcounty.gov/189/County-Council" target="_blank" rel="noopener">County Council page</a> (blocked our reader on Dec 8, 2026).</p>
+  <p class="small">The Administrator and Clerk names were seen in an October 2026 county ordinance document. Please confirm on the <a href="https://www.spartanburgcounty.gov/189/County-Council" target="_blank" rel="noopener">County Council page</a> (blocked our reader on Dec 8, 2026).</p>
 
   <h3>South Carolina General Assembly</h3>
   <p class="small">City addresses we checked fall in these districts. Your address may differ, so please use the official lookup: <a href="https://www.scstatehouse.gov/legislatorssearch.php" target="_blank" rel="noopener">Find Your Legislator</a>. The State House site says Nov 3, 2026 election data is not yet updated. Confirm each member after the new session is seated.</p>
@@ -507,7 +526,6 @@ details summary{cursor:pointer;font-weight:700;color:var(--g800)}
   <p class="lede">Things we are still checking. If you find the official document, that's a wonderful way to help: <a class="share-link" data-subject="Community Connector tip" href="#share">email it to us</a>.</p>
   <div class="card">
     <ul class="clean" id="openlist">
-      <li><span class="chk">Still checking</span> Who won the Spartanburg County Council chair race on Nov 3, 2026, and the correct spelling of the Democratic nominee's name.</li>
       <li><span class="chk">Still checking</span> Whether any Spartanburg-area SC House seat changed hands on Nov 3, 2026 (the State House site had not updated its election data).</li>
       <li><span class="chk">Still checking</span> Official certification of the SC-4 U.S. House result.</li>
       <li><span class="chk">Still checking</span> Dec 14, 2026: City Council (5:30 PM) and County Council (5:15 PM) are both listed for the County Council Chambers that evening. The city meeting portal confirms the City Council meeting at 366 N Church St; the county listing is not yet confirmed. The City Council agenda was not yet posted as of Dec 8.</li>
@@ -535,6 +553,59 @@ details summary{cursor:pointer;font-weight:700;color:var(--g800)}
   </div>
 </footer>
 
+<script>
+/* ---------- 7-day weather (Open-Meteo, free, no key) ---------- */
+(function(){
+"use strict";
+var box=document.getElementById('wxdays'); if(!box) return;
+var NWS='https://forecast.weather.gov/MapClick.php?lat=34.9496&lon=-81.932';
+var API='https://api.open-meteo.com/v1/forecast?latitude=34.9496&longitude=-81.932'+
+  '&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max'+
+  '&temperature_unit=fahrenheit&timezone=America%2FNew_York&forecast_days=7';
+function wmo(c){ /* WMO weather code -> [icon, words] */
+  if(c===0) return ['☀️','Sunny'];
+  if(c===1) return ['🌤️','Mostly sunny'];
+  if(c===2) return ['⛅','Partly cloudy'];
+  if(c===3) return ['☁️','Cloudy'];
+  if(c===45||c===48) return ['🌫️','Fog'];
+  if(c>=51&&c<=55) return ['🌦️','Drizzle'];
+  if(c===56||c===57) return ['🧊','Freezing drizzle'];
+  if(c===61) return ['🌧️','Light rain'];
+  if(c===63) return ['🌧️','Rain'];
+  if(c===65) return ['🌧️','Heavy rain'];
+  if(c===66||c===67) return ['🧊','Freezing rain'];
+  if(c>=71&&c<=77) return ['🌨️','Snow'];
+  if(c>=80&&c<=82) return ['🌦️','Showers'];
+  if(c===85||c===86) return ['🌨️','Snow showers'];
+  if(c===95) return ['⛈️','Thunderstorms'];
+  if(c===96||c===99) return ['⛈️','Storms, hail'];
+  return ['🌡️','Mixed'];
+}
+var DN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+var MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+function fail(){
+  box.innerHTML='<p class="small">The forecast could not load right now. Please try again later, or see the <a href="'+NWS+'" target="_blank" rel="noopener">National Weather Service forecast</a>.</p>';
+}
+fetch(API).then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); }).then(function(d){
+  var w=d&&d.daily; if(!w||!w.time||!w.time.length) throw new Error('no data');
+  var out='';
+  for(var i=0;i<w.time.length;i++){
+    var p=w.time[i].split('-'), dt=new Date(+p[0],+p[1]-1,+p[2]);
+    var k=wmo(w.weather_code[i]);
+    var hi=Math.round(w.temperature_2m_max[i]), lo=Math.round(w.temperature_2m_min[i]);
+    var pr=w.precipitation_probability_max?w.precipitation_probability_max[i]:null;
+    var name=i===0?'Today':DN[dt.getDay()], date=MN[dt.getMonth()]+' '+dt.getDate();
+    out+='<div class="day'+(i===0?' today':'')+'" role="group" aria-label="'+name+', '+date+': '+k[1]+
+      ', high '+hi+', low '+lo+(pr!=null?', '+pr+' percent chance of rain':'')+'">'+
+      '<div class="dn">'+name+'</div><div class="dd">'+date+'</div>'+
+      '<div class="ic" aria-hidden="true">'+k[0]+'</div><div class="desc">'+k[1]+'</div>'+
+      '<div><span class="hi">'+hi+'&deg;</span> <span class="lo">'+lo+'&deg;</span></div>'+
+      (pr!=null?'<div class="rain">'+pr+'% rain</div>':'')+'</div>';
+  }
+  box.innerHTML=out;
+}).catch(fail);
+})();
+</script>
 <script src="data/updates.js"></script>
 <script>
 (function(){

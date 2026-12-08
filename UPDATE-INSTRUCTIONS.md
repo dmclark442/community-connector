@@ -24,7 +24,6 @@ Keep every change as small as possible, so the pull request is easy to read on a
 - Include an official's own stated reason for a decision when one is on the record.
 - Land-use items involving religious facilities: land-use grounds only, plus one short note that RLUIPA applies.
 - Records requests are drafts only. Never send, post, file, or email anything.
-- Add a Bible verse reference with a one-line note where Scripture fits. Do not quote verse text unless it can be checked against a published translation.
 - The Mayor is for policy and council business. Never route potholes, bills, trash, or water outages to the Mayor.
 - **Never invent a phone number, email address, or URL.** If it can't be confirmed on an official page, write "Still checking" and point to the City switchboard, 864-596-2000.
 - Tone: warm, plain, neighborly. Not alarmist. Red is used only for the 911 box.
