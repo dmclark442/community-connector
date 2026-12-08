@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Community Connector · Spartanburg City and County</title>
+<meta name="description" content="A friendly, neighbor-made guide to connecting with local representatives and getting answers about local government in the City of Spartanburg and Spartanburg County, South Carolina.">
+<style>
+:root{
+  --g900:#173d2e; --g800:#1f4d3a; --g700:#2a6248; --g600:#367a59; --g500:#4c9270;
+  --g200:#cfe5d8; --g100:#e7f3ec; --g50:#f3f9f5;
+  --paper:#fbfcf9; --ink:#1d2b24; --muted:#52645a; --line:#d7e5dc;
+  --gold:#8a5a00; --goldbg:#fdf3dc; --goldline:#ecd394;
+  --teal:#1f5f6b; --tealbg:#e3f1f3;
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--g700);text-underline-offset:2px}
+a:hover{color:var(--g900)}
+h1,h2,h3{line-height:1.25;color:var(--g900)}
+h2{font-size:1.55rem;margin:0 0 .4rem}
+h3{font-size:1.1rem;margin:0 0 .35rem}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+header.hero{background:linear-gradient(160deg,var(--g800),var(--g600));color:#fff;padding:34px 0 26px}
+header.hero h1{color:#fff;font-size:2.3rem;margin:.1rem 0 .3rem}
+header.hero .kicker{font-weight:600;letter-spacing:.03em;opacity:.9;margin:0}
+header.hero p{max-width:720px}
+.disclaimer{background:rgba(255,255,255,.14);border-radius:14px;padding:10px 14px;font-size:.92rem;max-width:760px}
+.hero-row{display:flex;gap:18px;flex-wrap:wrap;align-items:stretch;margin-top:16px}
+.hero-row .disclaimer{flex:1 1 380px}
+/* The ONLY red element on the page */
+.box911{flex:0 1 300px;background:#b3261e;color:#fff;border-radius:14px;padding:12px 16px;font-size:.95rem}
+.box911 strong{font-size:1.25rem}
+.box911 a{color:#fff;font-weight:700}
+nav.pills{position:sticky;top:0;z-index:20;background:rgba(251,252,249,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav.pills .wrap{display:flex;gap:8px;overflow-x:auto;padding:10px 18px;scrollbar-width:thin}
+nav.pills a{flex:0 0 auto;text-decoration:none;background:var(--g100);color:var(--g800);border-radius:999px;padding:6px 14px;font-size:.9rem;font-weight:600;white-space:nowrap}
+nav.pills a:hover{background:var(--g200)}
+section{padding:34px 0 10px;scroll-margin-top:60px}
+section .lede{color:var(--muted);margin-top:0}
+.secnum{display:inline-block;background:var(--g700);color:#fff;border-radius:999px;font-size:.8rem;font-weight:700;padding:2px 10px;margin-bottom:6px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;margin:14px 0;box-shadow:0 1px 2px rgba(23,61,46,.05)}
+.card.soft{background:var(--g50)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.grid .card{margin:0}
+ul.clean{padding-left:1.1rem;margin:.4rem 0}
+ul.clean li{margin:.25rem 0}
+.tag{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.05em;border-radius:999px;padding:1px 9px;margin-right:6px;vertical-align:1px}
+.tag.rec{background:var(--g100);color:var(--g800);border:1px solid var(--g200)}
+.tag.pat{background:var(--tealbg);color:var(--teal);border:1px solid #b9dbe0}
+.tag.q{background:var(--goldbg);color:var(--gold);border:1px solid var(--goldline)}
+.chk{display:inline-block;font-size:.75rem;font-weight:700;background:var(--goldbg);color:var(--gold);border:1px solid var(--goldline);border-radius:999px;padding:1px 9px;white-space:nowrap}
+.ok{display:inline-block;font-size:.75rem;font-weight:700;background:var(--g100);color:var(--g700);border:1px solid var(--g200);border-radius:999px;padding:1px 9px;white-space:nowrap}
+.finding .line{margin:.55rem 0;padding-left:2px}
+.finding .src{font-size:.85rem;word-break:break-word}
+.verse{background:var(--g50);border-left:4px solid var(--g500);border-radius:10px;padding:8px 12px;margin-top:12px;font-size:.95rem}
+.reason{background:#f7f7f2;border-radius:10px;padding:8px 12px;margin:.55rem 0;font-size:.95rem}
+.btn{display:inline-block;border:0;cursor:pointer;background:var(--g700);color:#fff;font:inherit;font-weight:600;font-size:.95rem;border-radius:999px;padding:8px 18px;text-decoration:none}
+.btn:hover{background:var(--g900);color:#fff}
+.btn.light{background:var(--g100);color:var(--g800)}
+.btn.light:hover{background:var(--g200)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{border:1px solid var(--g200);background:#fff;color:var(--g800);border-radius:999px;padding:6px 14px;font:inherit;font-size:.9rem;font-weight:600;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--g700);color:#fff;border-color:var(--g700)}
+.searchbar{display:flex;gap:8px;flex-wrap:wrap}
+.searchbar input{flex:1 1 260px;font:inherit;padding:10px 16px;border:2px solid var(--g200);border-radius:999px;outline:none;background:#fff}
+.searchbar input:focus{border-color:var(--g600)}
+.ccard .num{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:28px;border-radius:999px;background:var(--g100);color:var(--g800);font-weight:800;font-size:.8rem;margin-right:8px;flex:0 0 auto}
+.ccard .top{display:flex;align-items:flex-start;gap:2px}
+.ccard h3{margin:2px 0 4px}
+.ccard p{margin:.35rem 0}
+.ccard .script{background:var(--g50);border-radius:12px;padding:8px 12px;font-size:.95rem}
+.ccard .src{font-size:.82rem;color:var(--muted);word-break:break-word}
+.ccard .cats{font-size:.75rem;color:var(--muted)}
+.match{font-size:.78rem;color:var(--g700);font-weight:700}
+.fallback{border:2px dashed var(--g500);background:var(--g50)}
+.routing{background:var(--g800);color:#fff}
+.routing h3{color:#fff}
+.routing a{color:#d8f1e3}
+.meet{display:flex;gap:14px;align-items:flex-start;border-bottom:1px solid var(--line);padding:12px 0}
+.meet:last-child{border-bottom:0}
+.meet .date{flex:0 0 92px;background:var(--g100);border-radius:14px;text-align:center;padding:6px 4px;color:var(--g900);font-weight:700;line-height:1.2}
+.meet .date small{display:block;font-weight:600;font-size:.75rem;color:var(--g700)}
+.meet.past{opacity:.55}
+.when{font-size:.75rem;font-weight:800;border-radius:999px;padding:1px 9px;margin-left:6px}
+.when.today{background:var(--g700);color:#fff}
+.when.past{background:#eee;color:#555}
+.person{display:flex;flex-direction:column;gap:2px}
+.person .role{font-size:.85rem;color:var(--muted);font-weight:600}
+textarea#letter{width:100%;min-height:520px;font:15px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;border:1px solid var(--line);border-radius:14px;padding:14px;background:#fff;color:var(--ink)}
+.toast{display:inline-block;margin-left:8px;font-size:.9rem;color:var(--g700);font-weight:600}
+.legend span{margin-right:10px}
+footer{margin-top:40px;background:var(--g900);color:#dbeee3;padding:26px 0;font-size:.92rem}
+footer a{color:#fff}
+details summary{cursor:pointer;font-weight:700;color:var(--g800)}
+.small{font-size:.88rem;color:var(--muted)}
+@media (max-width:600px){
+  body{font-size:16px}
+  header.hero h1{font-size:1.8rem}
+  .meet .date{flex-basis:76px}
+  .card{padding:15px 15px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">Community Connector · City of Spartanburg and Spartanburg County, SC</p>
+    <h1>Welcome, neighbor</h1>
+    <p>This is a friendly place to find out what our local governments are working on, who represents you, and how to reach the right office. Everything here is about helping neighbors take part in our community, in about five minutes a day.</p>
+    <div class="hero-row">
+      <div class="disclaimer"><strong>Please note:</strong> Community Connector is an independent, neighbor-made guide. It is <strong>not</strong> an official City of Spartanburg or Spartanburg County website. Last updated <span id="lastupdated">December 8, 2026</span>. Each fact links to its official source so you can check it yourself.</div>
+      <div class="box911" role="note" aria-label="Emergency"><strong>Emergency? Call <a href="tel:911">911</a>.</strong><br>Fire, medical, crime in progress, or a gas smell (leave the area first). Non-emergency police or sheriff dispatch: <a href="tel:+18645962222">864-596-2222</a>.</div>
+    </div>
+  </div>
+</header>
+
+<nav class="pills" aria-label="Sections">
+  <div class="wrap">
+    <a href="#profile">1 · Profile</a>
+    <a href="#updates">2 · Community Updates</a>
+    <a href="#meetings">3 · Meetings</a>
+    <a href="#topics">4 · Topics</a>
+    <a href="#contact">5 · Who to Contact</a>
+    <a href="#reps">6 · Representatives</a>
+    <a href="#links">7 · Helpful Links</a>
+    <a href="#filing">8 · Filing &amp; Session</a>
+    <a href="#involved">9 · Get Involved</a>
+    <a href="#open">10 · Open Questions</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- 1. CONNECTOR PROFILE -->
+<section id="profile">
+  <span class="secnum">1</span>
+  <h2>Connector Profile</h2>
+  <p class="lede">Who this is for, what it watches, and the rules it follows.</p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Who this is for</h3>
+      <p>Residents of the City of Spartanburg (ZIP codes include 29301 to 29307) and Spartanburg County who want to stay informed and get involved. City residents live in one of six City Council districts (<a href="https://www.cityofspartanburg.org/316/City-Council" target="_blank" rel="noopener">City Council page</a>).</p>
+      <p><strong>Time budget:</strong> about 5 minutes a day. Every report is brief: the top two topics and one concrete action.</p>
+    </div>
+    <div class="card">
+      <h3>What it watches</h3>
+      <ul class="clean">
+        <li>Spartanburg City Council (Mayor plus six district members; council-manager government)</li>
+        <li>Spartanburg County Council</li>
+        <li>Spartanburg County School District 7 Board of Trustees (and other county districts as needed)</li>
+        <li>City Planning Commission, Board of Zoning Appeals (BZA), Design Review Board (DRB), and Board of Architectural Design and Historic Review (HARB)</li>
+        <li>Spartanburg Water: Commission of Public Works (water) and the Spartanburg Sanitary Sewer District (SSSD) Commission (sewer)</li>
+        <li>Spartanburg County Board of Voter Registration and Elections</li>
+        <li>South Carolina General Assembly (Spartanburg County delegation)</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Topics we follow</h3>
+      <ul class="clean">
+        <li>Taxes, fees, and bonds (including the hospitality tax and the county's penny sales tax for roads)</li>
+        <li>Contracts, development agreements, and tax incentives</li>
+        <li>Land use (including data centers)</li>
+        <li>Schools · Water and roads · Public safety · Elections</li>
+        <li>Everything Mayor Jerome Rice says or does in office</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card soft">
+    <h3>The rules this Connector follows</h3>
+    <ol>
+      <li><strong>Primary documents or nothing.</strong> No link, no claim. Every factual claim links to its official source.</li>
+      <li><strong>Every finding line is labeled:</strong>
+        <span class="tag rec">RECORD</span> from a primary document;
+        <span class="tag pat">PATTERN</span> what the documents show taken together;
+        <span class="tag q">QUESTION</span> not yet verified, including anything known only from news reports.</li>
+      <li><strong>Fair words.</strong> We never use crime words unless we are quoting an official finding from a court, auditor, inspector general, prosecutor, attorney general, or ethics board, with the link.</li>
+      <li><strong>Their reasons, too.</strong> When an official's own stated reason for a decision is on the record, we include it.</li>
+      <li><strong>Religious facilities and land use.</strong> Land-use items involving religious facilities are covered on land-use grounds only. The federal Religious Land Use and Institutionalized Persons Act (RLUIPA) applies to those cases.</li>
+      <li><strong>Drafts only.</strong> Records requests here are drafts. This site never sends, posts, files, or emails anything. You send it yourself.</li>
+      <li><strong>A word of Scripture.</strong> Where a Bible verse fits a finding, we add the reference with a one-line note.</li>
+      <li><strong>The right door for the right need.</strong> The Mayor is for policy and council business, not routine service requests. Potholes, bills, trash, and water outages go to the MySpartanburg app or the right department.</li>
+      <li><strong>Neighbors' tips are welcome, and they're private.</strong> Anything a neighbor sends is treated as a QUESTION until an official document confirms it. We never post a neighbor's words, name, or email.</li>
+      <li><strong>No made-up contact details.</strong> If a phone number, email, or link could not be confirmed on an official source, it is marked <span class="chk">Still checking</span>. When in doubt, call the City switchboard at <a href="tel:+18645962000">864-596-2000</a>.</li>
+    </ol>
+    <p class="small legend"><strong>How each item was checked:</strong>
+      <span><span class="ok">Checked Dec 8, 2026</span> read on the official page</span>
+      <span><span class="chk">Still checking</span> the official page could not be opened, or the fact is not yet on an official page</span>
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>The daily brief</h3>
+    <p>Each morning at <strong>7:00 AM Eastern Time</strong>, the Connector prepares a short brief: under 300 words, the top two topics, and one action for the week. This page shows the latest brief. (This website does not email or text anyone. It is a page you visit.)</p>
+    <details open id="brief">
+      <summary>Latest brief: <span id="briefdate"></span></summary>
+      <div id="briefbody"></div>
+    </details>
+  </div>
+</section>
+
+<!-- 2. COMMUNITY UPDATES -->
+<section id="updates">
+  <span class="secnum">2</span>
+  <h2>Community Updates: Five Things Neighbors Are Talking About</h2>
+  <p class="lede">Researched December 8, 2026. Each line is labeled, and each links to where it came from.</p>
+
+  <article class="card finding">
+    <h3>1. Systemwide water outage and boil-water advisory</h3>
+    <p class="line"><span class="tag rec">RECORD</span>On Nov 18, 2026 at 8:30 a.m., Spartanburg Water issued a systemwide Boil Water Advisory for all customers in the main Spartanburg Water system (excluding Landrum) "due to a significant loss of water pressure and/or service throughout the distribution system," and stated "There has been no confirmed contamination." <span class="src"><a href="https://www.spartanburgwater.org/news/spartanburg-water-issues-systemwide-boil-water-advisory" target="_blank" rel="noopener">Spartanburg Water, Nov 18 advisory</a></span></p>
+    <p class="line"><span class="tag rec">RECORD</span>Spartanburg Water stated that repairs on its 42-inch high service distribution line were completed at about 9 a.m. on Nov 19, "roughly 24 hours after customers began experiencing water service disruptions," and that refilling of close to 1,600 miles of distribution lines and storage tanks then began. <span class="src"><a href="https://www.spartanburgwater.org/news/11-am-update-repair-made-to-42-distribution-line-and-refilling-of-spartanburg-water-distribution-system-beginning" target="_blank" rel="noopener">Spartanburg Water, Nov 19 update</a></span></p>
+    <p class="line"><span class="tag rec">RECORD</span>The advisory was repealed at 9:20 a.m. on Sunday, Nov 22, 2026, after samples analyzed by Spartanburg Water's SCDES-certified laboratory met state and federal standards. <span class="src"><a href="https://www.spartanburgwater.org/news/spartanburg-water-repeals-systemwide-boil-water-advisory" target="_blank" rel="noopener">Spartanburg Water, Nov 22 repeal</a></span></p>
+    <p class="line"><span class="tag rec">RECORD</span>The Nov 23, 2026 City Council agenda included "Spartanburg Water Update Regarding the Service Outage on November 18th and November 19th," presented by Guy Boyle, CEO, Spartanburg Water. <span class="src"><a href="https://spartanburgsc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2944,plainText=false)" target="_blank" rel="noopener">Nov 23 City Council agenda (PDF)</a></span></p>
+    <p class="line"><span class="tag rec">RECORD</span>The SSSD Commission's 2026 schedule lists a meeting on Dec 8, 2026 at 200 Commerce Street, with the Commission of Public Works meeting to follow. <span class="src"><a href="https://www.spartanburgwater.org/sssd-commission" target="_blank" rel="noopener">SSSD Commission page</a></span></p>
+    <p class="line"><span class="tag q">QUESTION</span>What caused the 42-inch line to fail, and whether a written after-action or root-cause report exists, was not found on Spartanburg Water's site as of Dec 8, 2026. <span class="chk">Still checking</span></p>
+    <p class="small">Outage hub: <a href="https://www.spartanburgwater.org/sws-wide-water-outage-information" target="_blank" rel="noopener">Spartanburg Water outage information</a></p>
+    <div class="verse"><strong>Proverbs 27:23</strong> · Knowing the true condition of what has been entrusted to us is part of faithful care.</div>
+  </article>
+
+  <article class="card finding">
+    <h3>2. City budget holds the tax rate steady</h3>
+    <p class="line"><span class="tag rec">RECORD</span>In a news release posted May 27, 2026, the city stated that Council, "at their meeting on Tuesday," unanimously approved first reading of a $59.3 million operating budget for the fiscal year beginning July 1 that "holds the property tax rate steady, keeps all fees unchanged." Property taxes were projected at $22.2 million (about 7% growth with no millage change); Police $16.8 million, Fire $9.4 million, Public Works $10.8 million; and a 3% cost-of-living adjustment for employees. <span class="src"><a href="https://www.cityofspartanburg.org/CivicAlerts.aspx?AID=105" target="_blank" rel="noopener">City news release, May 27, 2026</a></span></p>
+    <p class="line"><span class="tag rec">RECORD</span>The FY 2026-2027 Adopted Budget lists Total General Fund $59,281,917. <span class="src"><a href="https://www.cityofspartanburg.org/DocumentCenter/View/3527/FY-2026-2027-Adopted-Budget" target="_blank" rel="noopener">FY 2026-2027 Adopted Budget (PDF)</a></span></p>
+    <p class="reason"><strong>The city's stated reason:</strong> leadership described "an expanding commercial tax base carrying a larger share of the City's costs each year, reducing the tax burden on residential households." (<a href="https://www.cityofspartanburg.org/CivicAlerts.aspx?AID=105" target="_blank" rel="noopener">source</a>)</p>
+    <p class="line"><span class="tag q">QUESTION</span>The exact millage number is on the budget's "Millage Ordinance" page (listed as page 78), which could not be read as text. <span class="chk">Still checking</span></p>
+    <div class="verse"><strong>Luke 14:28</strong> · Counting the cost before we build.</div>
+  </article>
+
+  <article class="card finding">
+    <h3>3. Morgan Square renovation financed by hospitality-tax bonds</h3>
+    <p class="line"><span class="tag rec">RECORD</span>The Nov 9, 2026 City Council consent agenda included Ordinance 2026-015 authorizing Special Obligation Bonds (Hospitality Fee Pledge) "in the Principal Amount of Not Exceeding $19,750,000." <span class="src"><a href="https://spartanburgsc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2941,plainText=false)" target="_blank" rel="noopener">Nov 9 City Council agenda (PDF)</a></span></p>
+    <p class="line"><span class="tag rec">RECORD</span>The city stated Council gave unanimous final approval to the estimated $18.2 million Morgan Square project, paid for with bonds backed by the city's 2% hospitality tax on prepared food and beverages. The design makes the square about 30% larger and takes it from 54 trees to 79; about 43 trees will be removed and replaced, and about 11 willow oaks are expected to remain. Construction is scheduled to begin in early 2027, with completion targeted for spring 2028. <span class="src"><a href="https://www.cityofspartanburg.org/CivicAlerts.aspx?AID=111" target="_blank" rel="noopener">City news release, Nov 10, 2026</a></span></p>
+    <p class="reason"><strong>The city's stated reason:</strong> the city made its last payment on an earlier hospitality tax bond in fiscal year 2025, and two other obligations end by fiscal year 2030, which "lets the City take on the new debt without affecting current programs or services." The city also stated its planning "does not rely on the Morgan Square project generating new economic activity." (<a href="https://www.cityofspartanburg.org/CivicAlerts.aspx?AID=111" target="_blank" rel="noopener">source</a>)</p>
+    <p class="line"><span class="tag pat">PATTERN</span>This borrowing is repaid from the hospitality tax, not the property tax. (Based on the ordinance title and the city's release above.)</p>
+    <p class="line"><span class="tag q">QUESTION</span>The Nov 9 minutes posted on the city's meeting portal are a scanned image; the "unanimous" vote comes from the city's news release. The final bond sale terms were not found as of Dec 8, 2026. <span class="chk">Still checking</span></p>
+    <div class="verse"><strong>Proverbs 22:7</strong> · Borrowing is a serious trust and deserves careful attention.</div>
+  </article>
+
+  <article class="card finding">
+    <h3>4. Data center agreements before County Council</h3>
+    <p class="small">Everything below comes from news reports only, so it is labeled QUESTION until we can read the county's own agendas, ordinances, and minutes. The county website blocked our automated reader on Dec 8, 2026. You can look yourself in the <a href="https://www.spartanburgcounty.gov/agendacenter" target="_blank" rel="noopener">County Agenda Center</a>.</p>
+    <p class="line"><span class="tag q">QUESTION</span>News reports say County Council declined a tax incentive for the proposed "Project Spero" AI data center in February 2026 and that the developer withdrew the project. <span class="src"><a href="https://www.foxcarolina.com/2026/02/27/company-withdraws-ai-data-center-spartanburg-county-consideration/" target="_blank" rel="noopener">News report (FOX Carolina), not a primary document</a></span></p>
+    <p class="line"><span class="tag q">QUESTION</span>News reports say County Council passed a data center moratorium with amendments in September 2026. <span class="src"><a href="https://www.live5news.com/2026/09/22/spartanburg-county-council-passes-data-center-moratorium-with-several-amendments/" target="_blank" rel="noopener">News report (Live 5 News), not a primary document</a></span></p>
+    <p class="line"><span class="tag q">QUESTION</span>News reports say that on Nov 16, 2026, County Council gave final approval to three data center development agreements (South Pine Street, 430 Jones Road, and AIB's CLT1 site at Tyger River Industrial Park) and first-reading approval to three more AIB projects (CLT2, CLT3, CLT4), which still need two more readings and public hearings. Reports differ on the vote count for the South Pine Street (Valara) agreement. <span class="src"><a href="https://www.foxcarolina.com/2026/11/18/spartanburg-co-council-gives-final-approval-3-data-center-agreements-advances-3-more/" target="_blank" rel="noopener">News report (FOX Carolina), not a primary document</a></span></p>
+    <p class="line"><span class="tag q">QUESTION</span>Each council member's stated reasons, from the official minutes. <span class="chk">Still checking</span></p>
+    <div class="verse"><strong>Proverbs 15:22</strong> · Plans go better when many neighbors are heard.</div>
+  </article>
+
+  <article class="card finding">
+    <h3>5. New faces in local leadership</h3>
+    <p class="line"><span class="tag rec">RECORD</span>City Manager Chris Story named Major Art D. Littlejohn, a 38-year veteran of the department, as Spartanburg Police Chief, succeeding Chief Alonzo Thompson, who announced his retirement in March. <span class="src"><a href="https://www.cityofspartanburg.org/CivicAlerts.aspx?AID=109" target="_blank" rel="noopener">City news release, Aug 10, 2026</a></span></p>
+    <p class="line"><span class="tag rec">RECORD</span>Council appointed Stinson W. Ferguson as City Attorney (city news item posted July 27, 2026). <span class="src"><a href="https://www.cityofspartanburg.org/CivicAlerts.aspx?AID=107" target="_blank" rel="noopener">City news release</a></span></p>
+    <p class="line"><span class="tag rec">RECORD</span>The city's Fire Services page lists Will Smart as Interim Fire Chief. <span class="src"><a href="https://www.cityofspartanburg.org/173/Fire-Services" target="_blank" rel="noopener">Fire Services page</a></span></p>
+    <p class="line"><span class="tag rec">RECORD</span>The State House's "Find Your Legislator" page says "Data from the November 3, 2026 Election has not yet been updated." <span class="src"><a href="https://www.scstatehouse.gov/legislatorssearch.php" target="_blank" rel="noopener">SC Legislature, Find Your Legislator</a></span></p>
+    <p class="line"><span class="tag q">QUESTION</span>News reports say County Council Chairman Manning Lynch did not seek another term, and that the 2026 chair race went to a Republican runoff (William Crawford vs. Mike Stacy) before the November general election against Democrat Lakesa (or Lekesa) Whitner. The winner and the correct spelling are <span class="chk">Still checking</span> <span class="src"><a href="https://www.foxcarolina.com/2026/06/10/upstate-county-council-races-head-runoff-elections/" target="_blank" rel="noopener">News report (FOX Carolina), not a primary document</a></span></p>
+    <div class="verse"><strong>1 Timothy 2:1-2</strong> · We pray for those who serve in authority, especially when they are new to the work.</div>
+  </article>
+</section>
+
+<!-- 3. MEETINGS AND DEADLINES -->
+<section id="meetings">
+  <span class="secnum">3</span>
+  <h2>Meetings and Deadlines</h2>
+  <p class="lede">As of December 8, 2026. Meetings can move, so please confirm on the official page before you go. Past dates fade automatically.</p>
+  <div class="card" id="meetlist"></div>
+</section>
+
+<!-- 4. TOPICS WE'RE FOLLOWING TOGETHER -->
+<section id="topics">
+  <span class="secnum">4</span>
+  <h2>Topics We're Following Together</h2>
+  <p class="lede">The open threads. Each one is still in progress, and neighbors are welcome to help find the official documents.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Taxes, fees, and bonds</h3>
+      <p><span class="tag rec">RECORD</span>City budget holds the property tax rate steady and keeps fees unchanged (<a href="https://www.cityofspartanburg.org/CivicAlerts.aspx?AID=105" target="_blank" rel="noopener">city release</a>).</p>
+      <p><span class="tag rec">RECORD</span>Hospitality-fee bonds of not more than $19,750,000 for Morgan Square (<a href="https://spartanburgsc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2941,plainText=false)" target="_blank" rel="noopener">Nov 9 agenda</a>).</p>
+      <p><span class="tag q">QUESTION</span>The city's exact millage number; the final bond sale terms; and the county's penny sales tax for roads (no primary document read yet). <span class="chk">Still checking</span></p>
+    </div>
+    <div class="card">
+      <h3>Contracts, development agreements, and tax incentives</h3>
+      <p><span class="tag rec">RECORD</span>In May 2026, City Council unanimously approved first reading of a development agreement with Barrett Realty Investments for a $71 million mixed-use development on the former City Hall block at 145 W Broad Street. The city said terms include "a 20-year fee-in-lieu-of-tax agreement that will also include Spartanburg County" (<a href="https://www.cityofspartanburg.org/CivicAlerts.aspx?AID=105" target="_blank" rel="noopener">city release</a>).</p>
+      <p><span class="tag q">QUESTION</span>Final reading of that agreement and its fee schedule; the county data center development agreements (news reports only, see Community Updates #4). <span class="chk">Still checking</span></p>
+    </div>
+    <div class="card">
+      <h3>Land use, including data centers</h3>
+      <p><span class="tag q">QUESTION</span>A county data center moratorium with amendments (news report only). <span class="chk">Still checking</span></p>
+      <p>City land-use boards meeting soon: BZA, HARB, Planning Commission, DRB (see <a href="#meetings">Meetings</a>). Staff contacts are on the <a href="https://www.cityofspartanburg.org/501/Boards-Commissions" target="_blank" rel="noopener">Boards and Commissions page</a>.</p>
+      <p class="small">If a land-use item involves a religious facility, we cover it on land-use grounds only. The federal Religious Land Use and Institutionalized Persons Act (RLUIPA) applies to those cases.</p>
+    </div>
+    <div class="card">
+      <h3>Schools</h3>
+      <p>District 7 serves the city. Its superintendent, board roster and chair, January 2027 meeting date, and records-request contact are <span class="chk">Still checking</span> (the district website blocked our reader). Which district serves a given address: <span class="chk">Still checking</span></p>
+      <p><a href="https://go.boarddocs.com/sc/spart7/Board.nsf/Public" target="_blank" rel="noopener">District 7 BoardDocs</a></p>
+    </div>
+    <div class="card">
+      <h3>Water and roads</h3>
+      <p><span class="tag rec">RECORD</span>November 18-22 systemwide outage and boil-water advisory (see Community Updates #1).</p>
+      <p><span class="tag q">QUESTION</span>The cause of the 42-inch line failure, and whether an after-action report will be published. <span class="chk">Still checking</span> A friendly records-request draft is in <a href="#involved">Get Involved</a>.</p>
+    </div>
+    <div class="card">
+      <h3>Public safety</h3>
+      <p><span class="tag rec">RECORD</span>New Police Chief Art Littlejohn (<a href="https://www.cityofspartanburg.org/CivicAlerts.aspx?AID=109" target="_blank" rel="noopener">city release</a>); Interim Fire Chief Will Smart (<a href="https://www.cityofspartanburg.org/173/Fire-Services" target="_blank" rel="noopener">Fire Services</a>).</p>
+      <p><span class="tag q">QUESTION</span>The Sheriff's name as shown on the Sheriff's official site. <span class="chk">Still checking</span></p>
+    </div>
+    <div class="card">
+      <h3>Elections</h3>
+      <p><span class="tag rec">RECORD</span>The State House site says data from the Nov 3, 2026 election has not yet been updated (<a href="https://www.scstatehouse.gov/legislatorssearch.php" target="_blank" rel="noopener">source</a>).</p>
+      <p><span class="tag q">QUESTION</span>County Council chair result; SC-4 certification; the November 2027 city election seats, date, and filing window. <span class="chk">Still checking</span></p>
+    </div>
+    <div class="card">
+      <h3>Mayor Jerome Rice</h3>
+      <p><span class="tag rec">RECORD</span>Elected Mayor in November 2021 after three terms representing District 5. Like the six council members, the Mayor "has one vote on legislative matters and holds no veto power" (<a href="https://www.cityofspartanburg.org/316/City-Council" target="_blank" rel="noopener">City Council page</a>).</p>
+      <p><span class="tag rec">RECORD</span>The Mayor is an ex officio full voting member of the SSSD Commission (sewer) (<a href="https://www.spartanburgwater.org/sssd-commission" target="_blank" rel="noopener">SSSD Commission page</a>).</p>
+      <p><span class="tag q">QUESTION</span>His current term end date, and his own recorded remarks at the Nov 23 Council meeting about the outage (meeting video is on the <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">portal</a>). <span class="chk">Still checking</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- 5. WHO TO CONTACT -->
+<section id="contact">
+  <span class="secnum">5</span>
+  <h2>Who to Contact</h2>
+  <p class="lede">38 friendly routing cards. Search in plain words, like "dead deer in the road" or "missed trash," or tap a category.</p>
+
+  <div class="card routing">
+    <h3>Routing rule of thumb</h3>
+    <ul class="clean">
+      <li><strong>Inside city limits:</strong> City of Spartanburg departments or the free <a href="https://www.cityofspartanburg.org/461/Service-Requests" target="_blank" rel="noopener">MySpartanburg app</a>.</li>
+      <li><strong>Outside city limits:</strong> Spartanburg County offices.</li>
+      <li><strong>State roads:</strong> SCDOT.</li>
+      <li><strong>Water and sewer:</strong> Spartanburg Water, inside or outside the city.</li>
+      <li><strong>Emergencies:</strong> always 911. <strong>Non-emergency police or sheriff dispatch:</strong> <a href="tel:+18645962222">864-596-2222</a>.</li>
+      <li><strong>The Mayor and Council</strong> are for policy and council business, not potholes, bills, trash, or water outages.</li>
+    </ul>
+  </div>
+
+  <div class="searchbar" role="search">
+    <label for="q" class="small" style="flex-basis:100%">Search all 38 cards</label>
+    <input id="q" type="search" placeholder="Try: dead deer in the road" autocomplete="off">
+    <button class="btn light" id="clearq" type="button">Clear</button>
+  </div>
+  <div class="chips" id="chips" aria-label="Categories"></div>
+  <p class="small" id="resultnote" aria-live="polite"></p>
+  <div id="fallback" class="card fallback" hidden>
+    <h3>We couldn't find a match, neighbor. These folks can point you the right way:</h3>
+    <ul class="clean">
+      <li>City offices switchboard: <a href="tel:+18645962000">864-596-2000</a></li>
+      <li>Spartanburg County Voter Registration and Elections: <a href="tel:+18645962549">864-596-2549</a></li>
+      <li>Non-emergency police or sheriff dispatch: <a href="tel:+18645962222">864-596-2222</a></li>
+      <li>Emergencies: <a href="tel:911">911</a></li>
+    </ul>
+    <p class="small">Spartanburg County's main switchboard number: <span class="chk">Still checking</span> We will show it once it is confirmed on spartanburgcounty.gov.</p>
+  </div>
+  <div class="grid" id="cards"></div>
+</section>
+
+<!-- 6. MEET YOUR REPRESENTATIVES -->
+<section id="reps">
+  <span class="secnum">6</span>
+  <h2>Meet Your Representatives</h2>
+  <p class="lede">The people who represent you. Reach out about policy, votes, and community ideas. For service requests (potholes, bills, trash, water outages), please use <a href="#contact">Who to Contact</a>.</p>
+
+  <h3>City of Spartanburg</h3>
+  <div class="grid">
+    <div class="card person"><span class="role">Mayor</span><strong>Jerome Rice</strong><a href="mailto:Jerome.Rice@cityofspartanburg.org">Jerome.Rice@cityofspartanburg.org</a><span class="small">Elected Mayor in November 2021 after three terms representing District 5. Also an ex officio voting member of the SSSD Commission. Current term end date: <span class="chk">Still checking</span></span><span class="small">The Mayor is for policy and council business, not routine service requests.</span></div>
+    <div class="card person"><span class="role">District 1</span><strong>Meghan Smith</strong><a href="mailto:mesmith@cityofspartanburg.org">mesmith@cityofspartanburg.org</a></div>
+    <div class="card person"><span class="role">District 2</span><strong>Leslie Rodgers</strong><a href="mailto:lrodgers@cityofspartanburg.org">lrodgers@cityofspartanburg.org</a></div>
+    <div class="card person"><span class="role">District 3</span><strong>Ruth Littlejohn</strong><a href="mailto:rlittlejohn@cityofspartanburg.org">rlittlejohn@cityofspartanburg.org</a></div>
+    <div class="card person"><span class="role">District 4</span><strong>Jamie Fulmer</strong><a href="mailto:jfulmer@cityofspartanburg.org">jfulmer@cityofspartanburg.org</a></div>
+    <div class="card person"><span class="role">District 5</span><strong>Janie Salley</strong><a href="mailto:jsalley@cityofspartanburg.org">jsalley@cityofspartanburg.org</a></div>
+    <div class="card person"><span class="role">District 6</span><strong>Erica Brown</strong><a href="mailto:ebrown@cityofspartanburg.org">ebrown@cityofspartanburg.org</a></div>
+    <div class="card person"><span class="role">City Clerk and Office Manager</span><strong>Christie Lindsey</strong><a href="tel:+18645962796">864-596-2796</a><a href="mailto:clindsey@cityofspartanburg.org">clindsey@cityofspartanburg.org</a></div>
+    <div class="card person"><span class="role">City Manager</span><strong>Chris Story</strong><a href="tel:+18645962796">864-596-2796</a><a href="mailto:cstory@cityofspartanburg.org">cstory@cityofspartanburg.org</a><span class="small"><a href="https://www.cityofspartanburg.org/270/City-Managers-Office" target="_blank" rel="noopener">City Manager's Office</a></span></div>
+  </div>
+  <p class="small">Source: <a href="https://www.cityofspartanburg.org/316/City-Council" target="_blank" rel="noopener">City Council page</a> <span class="ok">Checked Dec 8, 2026</span> Not sure which district you live in? Call the city switchboard at <a href="tel:+18645962000">864-596-2000</a>.</p>
+
+  <h3>Spartanburg County</h3>
+  <div class="grid">
+    <div class="card person"><span class="role">County Administrator</span><strong>B. Cole Alverson</strong><span class="chk">Still checking</span></div>
+    <div class="card person"><span class="role">Clerk to Council</span><strong>Angela G. Walker</strong><span class="chk">Still checking</span></div>
+    <div class="card person"><span class="role">County Council Chair (after the 2026 election)</span><strong>Still checking</strong><span class="small">See Open Questions.</span></div>
+  </div>
+  <p class="small">These names were seen in an October 2026 county ordinance document. Please confirm on the <a href="https://www.spartanburgcounty.gov/189/County-Council" target="_blank" rel="noopener">County Council page</a> (blocked our reader on Dec 8, 2026).</p>
+
+  <h3>South Carolina General Assembly</h3>
+  <p class="small">City addresses we checked fall in these districts. Your address may differ, so please use the official lookup: <a href="https://www.scstatehouse.gov/legislatorssearch.php" target="_blank" rel="noopener">Find Your Legislator</a>. The State House site says Nov 3, 2026 election data is not yet updated. Confirm each member after the new session is seated.</p>
+  <div class="grid">
+    <div class="card person"><span class="role">State Senate, District 11</span><strong>Sen. Josh Kimbrell</strong><a href="tel:+18032126108">(803) 212-6108</a><a href="https://www.scstatehouse.gov/member.php?code=0993465790" target="_blank" rel="noopener">Official member page</a><span class="ok">Checked Dec 8, 2026</span></div>
+    <div class="card person"><span class="role">State Senate, District 13</span><strong>Sen. Shane R. Martin</strong><a href="tel:+18032126420">(803) 212-6420</a><a href="https://www.scstatehouse.gov/member.php?code=1179545313" target="_blank" rel="noopener">Official member page</a><span class="ok">Checked Dec 8, 2026</span></div>
+    <div class="card person"><span class="role">State House, District 31</span><strong>Rep. Rosalyn D. Henderson-Myers</strong><a href="tel:+18032126965">(803) 212-6965</a><a href="https://www.scstatehouse.gov/member.php?code=0824999901" target="_blank" rel="noopener">Official member page</a><span class="ok">Checked Dec 8, 2026</span></div>
+    <div class="card person"><span class="role">State House, District 32</span><strong>Rep. W. Scott Montgomery IV</strong><a href="tel:+18032126790">(803) 212-6790</a><a href="https://www.scstatehouse.gov/member.php?code=1351704384" target="_blank" rel="noopener">Official member page</a><span class="ok">Checked Dec 8, 2026</span></div>
+  </div>
+
+  <h3>U.S. House of Representatives</h3>
+  <div class="grid">
+    <div class="card person"><span class="role">U.S. Representative, SC-4</span><strong>William Timmons</strong><a href="tel:+12022256030">(202) 225-6030</a><a href="https://timmons.house.gov/" target="_blank" rel="noopener">timmons.house.gov</a><span class="small">Listed on <a href="https://www.house.gov/representatives" target="_blank" rel="noopener">house.gov</a> <span class="ok">Checked Dec 8, 2026</span></span><span class="small"><span class="tag q">QUESTION</span>A news summary says he won re-election on Nov 3, 2026. Official results and certification: <span class="chk">Still checking</span> on <a href="https://scvotes.gov" target="_blank" rel="noopener">scvotes.gov</a>.</span></div>
+  </div>
+</section>
+
+<!-- 7. HELPFUL LINKS -->
+<section id="links">
+  <span class="secnum">7</span>
+  <h2>Helpful Links</h2>
+  <p class="lede">Official sources, all in one place.</p>
+  <div class="grid">
+    <div class="card"><h3>City of Spartanburg</h3><ul class="clean">
+      <li><a href="https://www.cityofspartanburg.org" target="_blank" rel="noopener">City website</a></li>
+      <li><a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">Meeting portal (agendas, packets, minutes, video)</a></li>
+      <li><a href="https://www.cityofspartanburg.org/289/Budgets" target="_blank" rel="noopener">City budgets</a></li>
+      <li><a href="https://library.municode.com/sc/spartanburg/codes/code_of_ordinances" target="_blank" rel="noopener">City Code of Ordinances</a></li>
+      <li><a href="https://cityofspartanburgsc.nextrequest.com/" target="_blank" rel="noopener">Public records requests (NextRequest)</a></li>
+      <li><a href="https://www.cityofspartanburg.org/461/Service-Requests" target="_blank" rel="noopener">Service requests and the MySpartanburg app</a></li>
+    </ul></div>
+    <div class="card"><h3>Spartanburg County and schools</h3><ul class="clean">
+      <li><a href="https://www.spartanburgcounty.gov" target="_blank" rel="noopener">Spartanburg County website</a></li>
+      <li><a href="https://www.spartanburgcounty.gov/agendacenter" target="_blank" rel="noopener">County Agenda Center</a></li>
+      <li><a href="https://go.boarddocs.com/sc/spart7/Board.nsf/Public" target="_blank" rel="noopener">District 7 BoardDocs</a></li>
+      <li><a href="https://ed.sc.gov" target="_blank" rel="noopener">SC Department of Education</a></li>
+    </ul></div>
+    <div class="card"><h3>Water, roads, state, and elections</h3><ul class="clean">
+      <li><a href="https://www.spartanburgwater.org/sws-wide-water-outage-information" target="_blank" rel="noopener">Spartanburg Water outage page</a></li>
+      <li><a href="https://ris.scdot.org/RoadwayInformationStreetFinder.aspx" target="_blank" rel="noopener">SCDOT road ownership finder</a></li>
+      <li><a href="https://www.scstatehouse.gov/" target="_blank" rel="noopener">SC Legislature</a> and <a href="https://www.scstatehouse.gov/legislatorssearch.php" target="_blank" rel="noopener">Find Your Legislator</a></li>
+      <li><a href="https://www.scstatehouse.gov/code/t30c004.php" target="_blank" rel="noopener">SC Freedom of Information Act (Code Title 30, Chapter 4)</a></li>
+      <li><a href="https://scvotes.gov" target="_blank" rel="noopener">SC Election Commission</a></li>
+    </ul></div>
+  </div>
+</section>
+
+<!-- 8. FILING AND SESSION -->
+<section id="filing">
+  <span class="secnum">8</span>
+  <h2>Filing and Session</h2>
+  <p class="lede">Election filing windows and the legislative calendar.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>SC General Assembly, 2027 session</h3>
+      <p><strong>Convenes: Tuesday, January 12, 2027.</strong> The SC Constitution (Article III, Section 9) says the General Assembly meets "on the second Tuesday of January of each year." <a href="https://www.scstatehouse.gov/scconstitution/A03.pdf" target="_blank" rel="noopener">SC Constitution, Article III (PDF)</a> <span class="ok">Checked Dec 8, 2026</span></p>
+      <p><strong>Must adjourn by: 5:00 PM, Thursday, May 13, 2027</strong> (the second Thursday in May), unless the session is extended as the law allows. <a href="https://www.scstatehouse.gov/code/t02c001.php" target="_blank" rel="noopener">SC Code Section 2-1-180</a> <span class="ok">Checked Dec 8, 2026</span></p>
+      <p>Track bills at <a href="https://www.scstatehouse.gov/" target="_blank" rel="noopener">scstatehouse.gov</a>.</p>
+    </div>
+    <div class="card">
+      <h3>City of Spartanburg municipal election, November 2027</h3>
+      <p>Candidate filing window, election date, and which seats are up: <span class="chk">Still checking</span></p>
+      <p>Check the <a href="https://scvotes.gov/elections-statistics/municipal-elections/" target="_blank" rel="noopener">SC Election Commission municipal elections page</a> and the county elections office at <a href="tel:+18645962549">864-596-2549</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 9. GET INVOLVED -->
+<section id="involved">
+  <span class="secnum">9</span>
+  <h2>Get Involved: A Friendly Way to Ask a Question</h2>
+  <p class="lede">Public records belong to all of us, and asking for them is a normal, respectful part of community life. Below is a draft letter you can edit, copy, or download. <strong>This site never sends anything.</strong> You send it yourself.</p>
+
+  <div class="card soft">
+    <h3>Before you send it, please:</h3>
+    <ol>
+      <li>Call Spartanburg Water Customer Experience at <a href="tel:+18645826375">864-582-6375</a> and ask where they accept records requests (mail, email, or a form). <span class="chk">Still checking</span></li>
+      <li>Check whether an after-action report has already been posted on the <a href="https://www.spartanburgwater.org/sws-wide-water-outage-information" target="_blank" rel="noopener">outage information page</a>. If it has, you may not need item 1.</li>
+      <li>Fill in your own name, address, and contact information, and the date.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <textarea id="letter" aria-label="Records request draft letter" spellcheck="true"></textarea>
+    <p style="margin-top:12px">
+      <button class="btn" id="copyLetter" type="button">Copy letter</button>
+      <button class="btn light" id="dlLetter" type="button">Download as text file</button>
+      <button class="btn light" id="resetLetter" type="button">Reset draft</button>
+      <span class="toast" id="toast" aria-live="polite"></span>
+    </p>
+    <p class="small">About the timeline: S.C. Code Section 30-4-30(C) says a public body must notify the requester of its decision within ten days, not counting Saturdays, Sundays, and legal public holidays (twenty such days if the records are more than 24 months old). If the request is granted, the records must be provided within thirty calendar days of that decision (thirty-five for records more than 24 months old). <a href="https://www.scstatehouse.gov/code/t30c004.php" target="_blank" rel="noopener">Read the law</a> <span class="ok">Checked Dec 8, 2026</span></p>
+  </div>
+
+  <div class="card soft" id="share">
+    <h3>Share with Community Connector</h3>
+    <p>Neighbors notice things first. Send us an email with a <strong>tip</strong> (something coming up), a <strong>question</strong> about local government, or a <strong>correction</strong> to this site. It helps to include where we could confirm it, like a link to an agenda or an official page.</p>
+    <ul class="clean">
+      <li><strong>Not for emergencies.</strong> Call 911.</li>
+      <li><strong>Not for service requests.</strong> Potholes, trash, and bills go to the MySpartanburg app or the right office (see <a href="#contact">Who to Contact</a>).</li>
+      <li><strong>Please don't include other people's private information</strong> (home addresses, phone numbers, health or family details).</li>
+      <li><strong>How we use it:</strong> we read every message. We never post your words, name, or email address. A tip only reaches this site if it leads us to an official document, and then the site links to that document.</li>
+    </ul>
+    <p><a class="btn share-link" data-subject="Community Connector tip" href="#share">Email us</a> <span class="small share-status"></span></p>
+  </div>
+
+  <h3>Where to send records requests</h3>
+  <div class="grid">
+    <div class="card"><h3>City of Spartanburg</h3><p>Submit through <a href="https://cityofspartanburgsc.nextrequest.com/" target="_blank" rel="noopener">NextRequest</a>, and note the FOIA fees. Questions: City Clerk Christie Lindsey, <a href="tel:+18645962796">864-596-2796</a>. <a href="https://www.cityofspartanburg.org/320/FOIA-Information" target="_blank" rel="noopener">FOIA Information page</a> <span class="ok">Checked Dec 8, 2026</span></p></div>
+    <div class="card"><h3>Spartanburg County</h3><p>Online request form, or mail Spartanburg County, Attn: FOIA, P.O. Box 5666, Spartanburg, SC 29304, or fax 864-596-2232. The county states it gives an initial response within 10 business days (20 for records more than 24 months old). County pages show two different hourly research rates ($24.3159 and $20). <span class="chk">Still checking</span> <a href="https://www.spartanburgcounty.gov/563/FOIA" target="_blank" rel="noopener">County FOIA page</a></p></div>
+    <div class="card"><h3>Spartanburg Water</h3><p>Records-request address and method: <span class="chk">Still checking</span> Call Customer Experience at <a href="tel:+18645826375">864-582-6375</a> and ask where to send a records request.</p></div>
+    <div class="card"><h3>District 7</h3><p>Records-request contact: <span class="chk">Still checking</span> District office: <a href="tel:+18645944400">864-594-4400</a> <span class="chk">Still checking</span></p></div>
+  </div>
+</section>
+
+<!-- 10. OPEN QUESTIONS -->
+<section id="open">
+  <span class="secnum">10</span>
+  <h2>Open Questions</h2>
+  <p class="lede">Things we are still checking. If you find the official document, that's a wonderful way to help: <a class="share-link" data-subject="Community Connector tip" href="#share">email it to us</a>.</p>
+  <div class="card">
+    <ul class="clean" id="openlist">
+      <li><span class="chk">Still checking</span> Who won the Spartanburg County Council chair race on Nov 3, 2026, and the correct spelling of the Democratic nominee's name.</li>
+      <li><span class="chk">Still checking</span> Whether any Spartanburg-area SC House seat changed hands on Nov 3, 2026 (the State House site had not updated its election data).</li>
+      <li><span class="chk">Still checking</span> Official certification of the SC-4 U.S. House result.</li>
+      <li><span class="chk">Still checking</span> Dec 14, 2026: City Council (5:30 PM) and County Council (5:15 PM) are both listed for the County Council Chambers that evening. The city meeting portal confirms the City Council meeting at 366 N Church St; the county listing is not yet confirmed. The City Council agenda was not yet posted as of Dec 8.</li>
+      <li><span class="chk">Still checking</span> The City's exact FY 2026-27 millage number (scanned page of the budget).</li>
+      <li><span class="chk">Still checking</span> The Nov 9, 2026 City Council minutes are a scanned image; the vote on Ordinance 2026-015 is known only from the city's news release.</li>
+      <li><span class="chk">Still checking</span> The cause of the Nov 18 water line failure, and whether an after-action report will be published.</li>
+      <li><span class="chk">Still checking</span> County data center agreements: primary documents (agendas, ordinances, minutes, vote tallies) not yet read; news reports differ on one vote.</li>
+      <li><span class="chk">Still checking</span> District 7: current superintendent, board roster and chair, January 2027 meeting date, and records-request contact (district website blocked automated reading).</li>
+      <li><span class="chk">Still checking</span> Which City Council seats are on the November 2027 ballot, the election date, and the filing window.</li>
+      <li><span class="chk">Still checking</span> Spartanburg County's main switchboard number, and the correct county FOIA hourly rate.</li>
+      <li><span class="chk">Still checking</span> The Sheriff's name on the Sheriff's official site; the Municipal Court phone number.</li>
+      <li><span class="chk">Still checking</span> Who removes dead animals from city streets and county roads.</li>
+      <li><span class="chk">Still checking</span> Whether any rural addresses get electricity from a cooperative instead of Duke Energy.</li>
+      <li><span class="chk">Still checking</span> Every item from spartanburgcounty.gov, spartanburg7.org, BoardDocs, spartanburgsheriff.org, duke-energy.com, piedmontng.com, and sc811.com. These sites could not be opened by our reader on Dec 8, 2026, so their details are shown as Still checking.</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Community Connector</strong> is an independent, neighbor-made guide for the City of Spartanburg and Spartanburg County, South Carolina. It is not an official government website and is not affiliated with the City, the County, Spartanburg Water, or any school district.</p>
+    <p>Facts researched December 8, 2026. Things change, so please confirm on the linked official source before you rely on any detail. Emergencies: call 911.</p>
+  </div>
+</footer>
+
+<script src="data/updates.js"></script>
+<script>
+(function(){
+"use strict";
+
+/* ---------- helpers ---------- */
+function T(num,label){ // tel link
+  var d=num.replace(/[^0-9]/g,'');
+  if(d.length===10) d='1'+d;
+  return '<a href="tel:+'+d+'">'+(label||num)+'</a>';
+}
+function M(addr){ return '<a href="mailto:'+addr+'">'+addr+'</a>'; }
+function L(url,label){ return '<a href="'+url+'" target="_blank" rel="noopener">'+label+'</a>'; }
+var CHK='<span class="chk">Still checking</span>';
+
+/* ---------- the 38 contact cards ---------- */
+var C=[
+/* ROADS AND STREETS */
+{n:1,cats:['Roads'],title:'Pothole, street repair, curb, or sidewalk on a city street',
+ kw:'pothole potholes street repair curb sidewalk pavement city street road',
+ lines:['Report it on the free MySpartanburg app (Apple App Store and Google Play) or online at '+L('https://www.cityofspartanburg.org/461/Service-Requests','Service Requests')+'.',
+  'Public Works, 801 Union St · '+T('864-596-3690'),
+  'Engineering Inspector Michael Allegretto · '+T('864-562-4398')+' · '+M('mallegretto@cityofspartanburg.org'),
+  'Note: alleys in the city are private, not city-maintained.'],
+ script:'"There is a pothole at [street and nearest cross street], about [size], in the [lane]."',
+ src:[['https://www.cityofspartanburg.org/417/Street-Maintenance','Street Maintenance','v'],['https://www.cityofspartanburg.org/461/Service-Requests','Service Requests','v']]},
+{n:2,cats:['Roads'],title:'Streetlight out, traffic signal problem, or sign request (city)',
+ kw:'streetlight street light light out traffic signal sign stop sign',
+ lines:['Traffic Services Manager Randall Farr · '+T('864-596-3741')+' · '+M('refarr@cityofspartanburg.org'),
+  'Traffic Services, 189 John B. White Sr. Blvd'],
+ script:'"The [streetlight / traffic signal / sign] at [location] is [out / blinking / damaged / missing], and I first noticed it on [date]."',
+ src:[['https://www.cityofspartanburg.org/169/Traffic-Services','Traffic Services','v']]},
+{n:3,cats:['Roads','State/Federal'],title:'Not sure who owns the road?',
+ kw:'road owner who owns which road state county city finder lookup',
+ lines:['Use SCDOT\'s '+L('https://ris.scdot.org/RoadwayInformationStreetFinder.aspx','Roadway Information System street finder')+' (linked from the city\'s Street Maintenance page). Then use the city, county, or SCDOT card below.'],
+ script:'"I looked up [street name] in the SCDOT street finder and it shows [owner]. Who should I contact about [the problem]?"',
+ src:[['https://www.cityofspartanburg.org/417/Street-Maintenance','Street Maintenance','v']]},
+{n:4,cats:['Roads'],title:'County road outside the city (potholes, drainage, ditches, paving requests)',
+ kw:'county road pothole drainage ditch paving outside city rural',
+ lines:['Spartanburg County Roads and Bridges, 9039 Fairforest Rd · '+T('864-595-5320')+' · weekdays 8:00-4:30 '+CHK,
+  'The county notes vehicle damage claims are considered only if the county had prior notice of the problem, so report potholes early. '+CHK],
+ script:'"I would like to report a [pothole / drainage problem] on [road name] near [landmark or house number], outside the city limits."',
+ src:[['https://www.spartanburgcounty.gov/157/Roads-and-Bridges','County Roads and Bridges','s']]},
+{n:5,cats:['Roads','State/Federal'],title:'State highway or state-maintained road',
+ kw:'state highway state road scdot interstate route pothole',
+ lines:['SCDOT · '+T('855-467-2368','855-GO-SCDOT (855-467-2368)'),
+  'Or submit a Maintenance Work Request on '+L('https://www.scdot.org/business/maintenance.html','SCDOT\'s maintenance page')+'.'],
+ script:'"There is a [pothole / problem] on [route number or road name] near [landmark], in the [direction] lanes."',
+ src:[['https://www.scdot.org/business/maintenance.html','SCDOT Maintenance','v']]},
+{n:6,cats:['Roads','Water'],title:'Before you dig anywhere: call 811',
+ kw:'dig digging 811 utility lines mark locate fence plant tree',
+ lines:['Dial '+T('811','811')+' before you dig. Spartanburg Water\'s Contact page lists "Call Before You Dig: 811" and Palmetto Utility Protection Services (PUPS) at '+T('888-721-7877')+'.',
+  'Piedmont Natural Gas suggests allowing about three business days for lines to be marked. '+CHK,
+  'More at '+L('https://sc811.com','sc811.com')+' '+CHK],
+ script:'"I plan to dig at [address] starting [date] for [project]. Could you please have the lines marked?"',
+ src:[['https://www.spartanburgwater.org/contact','Spartanburg Water Contact','v'],['https://www.piedmontng.com/our-company/safety-information/call-811-before-you-dig','Piedmont Call 811 page','s']]},
+{n:7,cats:['Roads','Police/Fire/Animals'],title:'Dead deer or other dead animal in the road',
+ kw:'deer roadkill carcass dead animal wildlife road',
+ lines:[CHK+' The city\'s pages do not say which crew removes dead animals from city streets.',
+  '<strong>City streets:</strong> use the MySpartanburg app or call Public Works at '+T('864-596-3690')+'.',
+  '<strong>County roads:</strong> Roads and Bridges '+T('864-595-5320')+' ('+CHK+' whether they handle it).',
+  '<strong>State roads:</strong> SCDOT '+T('855-467-2368')+'.',
+  'For <strong>live</strong> nuisance wildlife, the city refers residents to the '+L('https://www.dnr.sc.gov/wildlife.html','SC Department of Natural Resources')+'.'],
+ script:'"There is a dead [deer / animal] in the road at [street and nearest cross street], in the [lane]. Could a crew remove it?"',
+ src:[['https://www.cityofspartanburg.org/171/Animal-Services','City Animal Services','v'],['https://www.cityofspartanburg.org/417/Street-Maintenance','Street Maintenance','v']]},
+
+/* WATER, SEWER, POWER, GAS */
+{n:8,cats:['Water'],title:'Water main break, no water, low pressure, or sewer backup',
+ kw:'water main break no water low pressure sewer backup leak outage boil spartanburg water',
+ lines:['Spartanburg Water · '+T('864-582-6375')+' (Mon-Fri 8 a.m.-5 p.m.)',
+  'After-hours emergencies: '+T('864-585-8296')],
+ script:'"I have [no water / low pressure / a sewer backup / water coming up from the ground] at [address], starting about [time]."',
+ src:[['https://www.spartanburgwater.org/contact','Spartanburg Water Contact','v']]},
+{n:9,cats:['Water'],title:'Water or sewer bill, start or stop service',
+ kw:'water bill billing sewer bill pay start stop service account',
+ lines:['Spartanburg Water Customer Experience, 200 Commerce Street, Spartanburg, SC 29306 · '+T('864-582-6375')+' · Mon-Fri 8 a.m.-5 p.m. (drive-through until 5:30)',
+  'Automated account line (toll-free): '+T('844-223-3041')+' · TDD: '+T('864-596-4907'),
+  'Damage claims: '+L('https://www.spartanburgwater.org/damage-claim-form','Damage Claims')+' on spartanburgwater.org'],
+ script:'"I have a question about my water bill for account [number] at [address]. Could you help me understand [the charge / my due date]?"',
+ src:[['https://www.spartanburgwater.org/contact','Spartanburg Water Contact','v']]},
+{n:10,cats:['Water'],title:'Power outage',
+ kw:'power outage electricity electric lights out duke energy',
+ lines:['Duke Energy Carolinas · '+T('800-769-3766','800-POWERON (800-769-3766)')+', or text OUT to 57801 '+CHK,
+  'Whether a rural address outside the city is served by an electric cooperative instead: '+CHK],
+ script:'"My power is out at [address], since about [time]. [Any details: a downed line, a loud pop, a whole street out.]"',
+ src:[['https://www.duke-energy.com/outages/restoring-your-power','Duke Energy outages page','s']]},
+{n:11,cats:['Water','Police/Fire/Animals'],title:'Gas smell or suspected leak',
+ kw:'gas smell gas leak natural gas odor piedmont',
+ lines:['<strong>Leave the area right away.</strong> Then, from a safe distance, call '+T('911','911')+' and Piedmont Natural Gas at '+T('800-752-7504')+'. '+CHK],
+ script:'"I smell gas at [address]. I have left the building and I am calling from [a safe place]."',
+ src:[['https://www.piedmontng.com/our-company/safety-information/natural-gas-safety','Piedmont natural gas safety page','s']]},
+{n:12,cats:['Water'],title:'Storm drain pollution or illegal discharge',
+ kw:'storm drain stormwater pollution illegal discharge culvert drainage flooding',
+ lines:['City Stormwater · '+T('864-596-3690'),
+  'Outside the city, the city refers residents to Spartanburg County at '+T('864-595-5349')+'.',
+  'The city does not maintain drainage outside city rights-of-way.'],
+ script:'"I saw [what you saw: oil, suds, a strange color] going into the storm drain at [location] on [date and time]."',
+ src:[['https://www.cityofspartanburg.org/164/Stormwater','City Stormwater','v']]},
+
+/* TRASH, RECYCLING, YARD WASTE */
+{n:13,cats:['Trash'],title:'Missed trash or recycling pickup, new or damaged roll cart (city)',
+ kw:'missed trash garbage pickup roll cart damaged cart new cart extra cart',
+ lines:['For city homes and buildings of 5 units or less.',
+  'Public Works Environmental Services · '+T('864-596-3690'),
+  'Coordinators: Curtis Cutler ('+M('ccutler@cityofspartanburg.org')+') and Morris Edwards ('+M('medwards@cityofspartanburg.org')+')',
+  'Carts out by 7:30 AM. Extra carts are $65 each, and each extra garbage cart adds $153 a year on the property tax notice.'],
+ script:'"My [trash / recycling] was not picked up at [address] on [day]. My cart was out by 7:30 AM."',
+ src:[['https://www.cityofspartanburg.org/161/Solid-Waste','City Solid Waste','v']]},
+{n:14,cats:['Trash'],title:'Recycling (city)',
+ kw:'recycling recycle blue cart single stream',
+ lines:['Blue cart, single stream, every other Monday (1st and 3rd, or 2nd and 4th, depending on your area map).',
+  'No glass, Styrofoam, plastic bags, or shredded paper.'],
+ script:'"Which recycling week is [address] on, the 1st and 3rd Mondays or the 2nd and 4th?"',
+ src:[['https://www.cityofspartanburg.org/163/Recycling','City Recycling','v']]},
+{n:15,cats:['Trash'],title:'Leaves, brush, and yard waste (city)',
+ kw:'leaves leaf brush limbs yard waste green waste',
+ lines:['Weekly zone schedule posted on the '+L('https://www.cityofspartanburg.org/162/Green-Waste','Green Waste page')+'.',
+  'Keep leaves separate from brush, and do not bag green waste.'],
+ script:'"Which week is [address] scheduled for green waste pickup?"',
+ src:[['https://www.cityofspartanburg.org/162/Green-Waste','City Green Waste','v']]},
+{n:16,cats:['Trash'],title:'Tires, electronics, construction debris (the city does not collect these)',
+ kw:'tires electronics tv computer construction debris disposal',
+ lines:['Spartanburg County Solid Waste · '+T('864-949-0211')+' (number as printed on the city\'s Solid Waste page)',
+  'County recycling coordinator · '+T('864-949-1658')+' '+CHK],
+ script:'"Where and when can I drop off [tires / electronics / construction debris], and is there a fee?"',
+ src:[['https://www.cityofspartanburg.org/161/Solid-Waste','City Solid Waste','v'],['https://www.spartanburgcounty.gov/158/Solid-Waste','County Solid Waste','s']]},
+{n:17,cats:['Trash'],title:'County recycling centers and Wellford Landfill',
+ kw:'recycling center convenience center landfill wellford dump county',
+ lines:['Wellford Landfill, 595 Little Mountain Rd, Wellford. '+CHK,
+  'Hours differ across county pages, so call '+T('864-949-0211')+' before you go.'],
+ script:'"What are today\'s hours for [the recycling center near me / the Wellford Landfill], and what can I bring?"',
+ src:[['https://www.spartanburgcounty.gov/166/Recycling','County Recycling','s']]},
+{n:18,cats:['Trash'],title:'Illegal dumping, littering, roll-cart violations, problems on city sidewalks or rights-of-way',
+ kw:'illegal dumping littering litter roll cart violation sidewalk right of way enforcement',
+ lines:['Environmental Services Enforcement Manager Jeff Tillerson · '+T('864-596-2911')+' · '+M('jtillerson@cityofspartanburg.org'),
+  'Environmental Services Enforcement, 100 N Liberty St · office '+T('864-580-5273'),
+  'Appeals must be in writing within 5 calendar days of a notice.'],
+ script:'"I would like to report [dumped items / litter] at [location], first noticed on [date]."',
+ src:[['https://www.cityofspartanburg.org/400/Environmental-Services-Enforcement','Environmental Services Enforcement','v']]},
+
+/* PERMITS, PLANNING, ZONING, CODE */
+{n:19,cats:['Permits'],title:'Building permit or inspection (city)',
+ kw:'building permit inspection construction renovation addition',
+ lines:['Building Inspections, 440 S Church St · '+T('864-596-2041')+' · '+M('buildingpermits@cityofspartanburg.org'),
+  'Building Official B.A. (Buddy) Bush · '+T('864-596-2111'),
+  'Senior Permit Specialist John Florek · '+T('864-596-2830')],
+ script:'"I am planning [project] at [address] inside the city. What permits and inspections will I need?"',
+ src:[['https://www.cityofspartanburg.org/241/Building-Inspections','Building Inspections','v']]},
+{n:20,cats:['Permits'],title:'Zoning, rezoning, variance, or Planning Commission / BZA comment (city)',
+ kw:'zoning rezoning variance planning commission bza board of zoning appeals drb harb design review historic',
+ lines:['Planning, 440 S Church St (mail: PO Box 1749, Spartanburg, SC 29304) · '+T('864-596-2068')+' · '+M('planning@cityofspartanburg.org'),
+  'Staff contact for BZA and Planning Commission: Nan Zhou ('+M('nzhou@cityofspartanburg.org')+')',
+  'DRB and HARB: Dominick Calace ('+M('dcalace@cityofspartanburg.org')+')'],
+ script:'"I would like to share a comment on [case or address] before the [board] meeting on [date]. How do I submit it?"',
+ src:[['https://www.cityofspartanburg.org/501/Boards-Commissions','Boards and Commissions','v']]},
+{n:21,cats:['Permits'],title:'Overgrown grass, nuisance or neglected property, housing conditions, condemned buildings (city)',
+ kw:'overgrown grass weeds nuisance property neglected house housing conditions condemned building code',
+ lines:['Use the MySpartanburg app, or call Property Maintenance and Housing Inspections at '+T('864-596-2915')+'.'],
+ script:'"The property at [address] has [overgrown grass / an open, empty building / another concern], and I first noticed it on [date]."',
+ src:[['https://www.cityofspartanburg.org/386/Condemnations','Condemnations','v'],['https://www.cityofspartanburg.org/461/Service-Requests','Service Requests','v']]},
+{n:22,cats:['Permits'],title:'Building permit outside the city',
+ kw:'county building permit codes inspection outside city',
+ lines:['Spartanburg County Building Codes, 366 N Church St, Suite 500 · '+T('864-596-2727')+' · 8:00-4:30 weekdays '+CHK],
+ script:'"I am planning [project] at [address], outside the city limits. What permits will I need?"',
+ src:[['https://www.spartanburgcounty.gov/173/Building-Codes','County Building Codes','s']]},
+{n:23,cats:['Permits'],title:'Zoning or site plans outside the city',
+ kw:'county zoning site plan planning development outside city',
+ lines:['Spartanburg County Planning and Development, 366 N Church St, Suite 700 · '+T('864-596-3570')+' '+CHK],
+ script:'"What are the land-use rules for [address], outside the city, and how do I submit a site plan?"',
+ src:[['https://www.spartanburgcounty.gov','Spartanburg County (directory page)','s']]},
+{n:24,cats:['Permits','Tax'],title:'City business license, fees, or city finance questions',
+ kw:'business license fees finance city taxes budget',
+ lines:['Finance, 295 E Main St · '+T('864-596-2055')],
+ script:'"I have a question about [my business license / a city fee] for [business name or address]."',
+ src:[['https://www.cityofspartanburg.org/287/Annual-Financial-Reports','City Finance','v']]},
+
+/* PROPERTY TAX AND RECORDS */
+{n:25,cats:['Tax'],title:'Property value or appraisal appeal',
+ kw:'property value appraisal appeal assessor assessment tax',
+ lines:['County Assessor, 366 N Church St, Suite 800, Spartanburg 29303 · '+T('864-596-2544')+' '+CHK],
+ script:'"I would like to understand how my property at [address] was appraised, and how to appeal if needed."',
+ src:[['https://www.spartanburgcounty.gov','Spartanburg County (directory page)','s']]},
+{n:26,cats:['Tax'],title:'Paying a property or vehicle tax bill',
+ kw:'property tax bill vehicle tax car tax pay treasurer auditor',
+ lines:['Paying: County Treasurer, 366 N Church St, Suite 300 · '+T('864-596-2603')+' '+CHK,
+  'Bill amounts and assessments: County Auditor, Suite 200 · '+T('864-596-2600')+' '+CHK],
+ script:'"I have a question about the [property / vehicle] tax bill for [address or plate], due [date]."',
+ src:[['https://www.spartanburgcounty.gov','Spartanburg County (directory page)','s']]},
+{n:27,cats:['Tax'],title:'Deeds and land records',
+ kw:'deed deeds land records register of deeds property records',
+ lines:['Register of Deeds, 366 N Church St, Suite 100 · '+T('864-596-2514')+' (record before 4:30 pm) '+CHK],
+ script:'"How can I get a copy of the deed for [address or owner name]?"',
+ src:[['https://www.spartanburgcounty.gov','Spartanburg County (directory page)','s']]},
+
+/* VOTING */
+{n:28,cats:['Voting'],title:'Register to vote, absentee ballot, polling place, am I registered?',
+ kw:'vote voting register registration absentee ballot polling place precinct election',
+ lines:['Spartanburg County Board of Voter Registration and Elections, 366 N Church St #1630, Spartanburg, SC 29303 (mail: PO Box 1287, Spartanburg, SC 29304)',
+  T('864-596-2549')+' · '+M('votepublicinfo@spartanburgcounty.org'),
+  'Absentee: '+M('voteabsentee@spartanburgcounty.org')+' · Director John Baucom',
+  'Check your registration anytime at '+L('https://scvotes.gov','scvotes.gov')+'.'],
+ script:'"I live at [address]. Could you tell me [my polling place / how to request an absentee ballot / whether I am registered]?"',
+ src:[['https://scvotes.gov/contact/county-voter-registration-election-offices/','SC Election Commission county offices','v']]},
+
+/* SCHOOLS */
+{n:29,cats:['Schools'],title:'Spartanburg County School District 7 (serves the city)',
+ kw:'school schools district 7 board trustees superintendent student',
+ lines:['District Administration Building, 610 Dupre Drive, Spartanburg, SC 29307 · '+T('864-594-4400')+' '+CHK,
+  'To speak at a board meeting, sign up the day of the meeting at the District Office or call '+T('864-594-4405')+'. '+CHK,
+  'Superintendent: '+CHK+' on '+L('https://www.spartanburg7.org/page/superintendent','the district\'s superintendent page')+'.'],
+ script:'"I would like to [speak at the next board meeting / ask about a school policy] regarding [topic]. What is the best way to do that?"',
+ src:[['https://go.boarddocs.com/sc/spart7/Board.nsf/Public','District 7 BoardDocs','s']]},
+{n:30,cats:['Schools'],title:'Other Spartanburg County school districts (outside District 7)',
+ kw:'school district other districts county schools',
+ lines:[CHK+' We will list district names, phones, and websites only after each is confirmed on the district\'s own site or the '+L('https://ed.sc.gov','SC Department of Education')+'.'],
+ script:'"I live at [address]. Which school district serves my home?"',
+ src:[['https://ed.sc.gov','SC Department of Education','v']]},
+
+/* POLICE, SHERIFF, FIRE, ANIMALS */
+{n:31,cats:['Police/Fire/Animals'],title:'Emergency',
+ kw:'emergency 911 fire medical crime danger ambulance',
+ lines:['Call '+T('911','911')+' for any emergency: fire, medical, a crime in progress, or danger to life.'],
+ script:'"I need help at [address or location]. [What is happening, in a few words.]"',
+ src:[]},
+{n:32,cats:['Police/Fire/Animals'],title:'Non-emergency police (city)',
+ kw:'police non-emergency report records city police department noise',
+ lines:['Spartanburg Police Department, 206 N Forest St',
+  'Police Dispatch '+T('864-596-2222')+' · Police Records '+T('864-596-2035'),
+  'Chief Art Littlejohn · '+T('864-596-2376')],
+ script:'"I would like to report [a non-emergency concern] at [location], which happened around [time]."',
+ src:[['https://www.cityofspartanburg.org/182/Police-Services','Police Services','v']]},
+{n:33,cats:['Police/Fire/Animals'],title:'Sheriff (outside the city)',
+ kw:'sheriff deputy county police outside city non-emergency',
+ lines:['Spartanburg County Sheriff\'s Office, 8045 Howard St, Spartanburg, SC 29303 '+CHK,
+  'Non-emergency '+T('864-596-2222')+' · front desk '+T('864-503-4500')+' '+CHK,
+  'Sheriff\'s name: '+CHK+' on the Sheriff\'s official site.'],
+ script:'"I live outside the city at [address] and would like to report [a non-emergency concern]."',
+ src:[['https://www.spartanburgsheriff.org/9/Contact-Us','Sheriff Contact Us page','s']]},
+{n:34,cats:['Police/Fire/Animals'],title:'Fire department (city, non-emergency)',
+ kw:'fire department non-emergency smoke detector fire chief',
+ lines:['Fire Services · '+T('864-596-2083'),
+  'Interim Fire Chief Will Smart · '+T('864-596-2445')],
+ script:'"I have a non-emergency question about [smoke alarms / fire safety / an inspection] at [address]."',
+ src:[['https://www.cityofspartanburg.org/173/Fire-Services','Fire Services','v']]},
+{n:35,cats:['Police/Fire/Animals'],title:'Animals: stray dogs, pets, and animal rules',
+ kw:'animal dog cat stray pet lost pet tethering feral cat tnr animal control',
+ lines:['<strong>Inside the city</strong> (ordinances, tethering, cold-weather rules, feral cat TNR): Spartanburg Police Animal Services · '+T('864-582-1558'),
+  'Lost pet in the city: Spartanburg Humane Society · '+T('864-583-4805'),
+  '<strong>Outside the city limits:</strong> Spartanburg County Animal Control · '+T('864-562-4083'),
+  'County Pet Resource Center, 1591 Southport Road '+CHK],
+ script:'"There is a [stray dog / animal concern] at [location]. It looks [calm / injured / aggressive]."',
+ src:[['https://www.cityofspartanburg.org/171/Animal-Services','City Animal Services','v'],['https://www.spartanburgcounty.gov/1410/Pet-Resource-Center','County Pet Resource Center','s']]},
+
+/* PARKS, TRANSIT, COURT */
+{n:36,cats:['Parks'],title:'Parks and recreation, community centers, programs (city)',
+ kw:'parks recreation community center programs playground sports',
+ lines:['Parks, Recreation and Special Events Director Kim Brown · '+T('864-562-4059'),
+  'Park Operations Manager Scott Page · '+T('864-596-2271'),
+  'Community Centers Manager Liz Walker · '+T('864-562-4199')],
+ script:'"I would like to know about [programs / reserving a space / a park repair] at [park or center name]."',
+ src:[['https://www.cityofspartanburg.org/218/Parks-Recreation','Parks and Recreation','v']]},
+{n:37,cats:['Parks'],title:'Buses (SPARTA), city tickets and fines, Municipal Court',
+ kw:'bus buses sparta transit transportation ticket fine court municipal court parking',
+ lines:['SPARTA public transit · '+T('864-562-4287')+' · Passenger Center open Mon-Fri 6 am-6 pm',
+  'Pay city tickets and fines online: '+L('https://ssl.sc.gov/checkout/CityOfSpartanburg/','Pay a Ticket'),
+  'Municipal Court, 180 Magnolia Street · phone '+CHK],
+ script:'"I would like to know [the bus route to my destination / how to pay or ask about ticket number ___]."',
+ src:[['https://www.cityofspartanburg.org/296/Public-Transportation','Public Transportation','v'],['https://www.cityofspartanburg.org/171/Animal-Services','Animal Services (Municipal Court address)','v']]},
+
+/* STATE AND FEDERAL */
+{n:38,cats:['State/Federal'],title:'Your state senator, state representative, and U.S. representative',
+ kw:'state senator representative legislator congress congressman federal agency general assembly',
+ lines:['See '+'<a href="#reps">Meet Your Representatives</a>'+', and look up any address at '+L('https://www.scstatehouse.gov/legislatorssearch.php','Find Your Legislator')+'.',
+  'U.S. Rep. William Timmons (SC-4) · '+L('https://timmons.house.gov/','timmons.house.gov')+' · '+T('202-225-6030','(202) 225-6030')],
+ script:'"I am a constituent at [address]. I would like to share my view on [bill or issue] / I need help with [a state or federal agency problem]."',
+ src:[['https://www.scstatehouse.gov/legislatorssearch.php','SC Legislature','v'],['https://www.house.gov/representatives','house.gov','v']]}
+];
+
+var CATS=['All','Roads','Water','Trash','Permits','Tax','Voting','Schools','Police/Fire/Animals','Parks','State/Federal'];
+
+/* ---------- search ---------- */
+var STOP=new Set(['in','the','a','about','who','to','for','my','is','on','an','of','and','or','i','at','do','how','what','where','there','can','me','with','i\'m','im','we','our','it']);
+var SYN=[
+  ['deer','roadkill','carcass','dead animal','wildlife'],
+  ['pothole','street repair'],
+  ['bill','billing'],
+  ['trash','garbage','pickup'],
+  ['vote','voting','ballot','registration'],
+  ['dog','stray','animal'],
+  ['outage','boil','no water','main break'],
+  ['streetlight','light out','signal']
+];
+var PHRASES=[];
+SYN.forEach(function(g){g.forEach(function(t){ if(t.indexOf(' ')>-1) PHRASES.push(t); });});
+PHRASES.sort(function(a,b){return b.length-a.length;});
+
+function norm(s){ return (' '+s.toLowerCase().replace(/<[^>]+>/g,' ').replace(/&[a-z]+;/g,' ').replace(/[^a-z0-9'\s-]/g,' ').replace(/[-']/g,' ').replace(/\s+/g,' ')+' '); }
+function esc(s){ return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'); }
+function singular(w){ if(w.length>3 && /ies$/.test(w)) return w.slice(0,-3)+'y'; if(w.length>3 && /(ches|shes|xes|ses)$/.test(w)) return w.slice(0,-2); if(w.length>3 && /s$/.test(w) && !/ss$/.test(w)) return w.slice(0,-1); return w; }
+function expand(unit){
+  var set=new Set([unit]); var s=singular(unit); set.add(s);
+  SYN.forEach(function(g){ if(g.indexOf(unit)>-1||g.indexOf(s)>-1) g.forEach(function(t){set.add(t);}); });
+  return Array.from(set);
+}
+function parseQuery(q){
+  var t=norm(q); var units=[];
+  PHRASES.forEach(function(p){ var re=new RegExp(' '+esc(p)+'s? '); if(re.test(t)){ units.push(p); t=t.replace(re,' '); } });
+  t.trim().split(' ').forEach(function(w){ if(w && !STOP.has(w) && units.indexOf(w)<0) units.push(w); });
+  return units;
+}
+function termRe(term){ return new RegExp(' '+esc(term).replace(/ /g,' ')+'(s|es)? '); }
+C.forEach(function(c){
+  c._head=norm(c.title+' '+c.kw);
+  c._all=norm(c.title+' '+c.kw+' '+c.lines.join(' ')+' '+c.script);
+});
+function search(q){
+  var units=parseQuery(q); if(!units.length) return null;
+  var res=[];
+  C.forEach(function(c){
+    var matched=0, head=0, direct=0;
+    units.forEach(function(u){
+      var terms=expand(u), hit=false, hh=false, dd=false, own=[u,singular(u)];
+      for(var i=0;i<terms.length;i++){ var re=termRe(terms[i]); if(re.test(c._all)){ hit=true; if(own.indexOf(terms[i])>-1) dd=true; } if(re.test(c._head)) hh=true; }
+      if(hit) matched++; if(hh) head++; if(dd) direct++;
+    });
+    if(matched>0) res.push({c:c,score:matched,direct:direct,head:head});
+  });
+  // Rank: most query words matched, then words matched exactly (not only by synonym), then title/keyword hits.
+  res.sort(function(a,b){ return b.score-a.score || b.direct-a.direct || b.head-a.head || a.c.n-b.c.n; });
+  return {units:units,res:res};
+}
+window.CC_search=search; // exposed for testing
+
+/* ---------- render cards ---------- */
+var cardsEl=document.getElementById('cards'), noteEl=document.getElementById('resultnote'), fbEl=document.getElementById('fallback'), qEl=document.getElementById('q');
+var activeCat='All';
+function srcHtml(c){
+  if(!c.src.length) return '';
+  return '<p class="src">Source: '+c.src.map(function(s){ return L(s[0],s[1])+' '+(s[2]==='v'?'<span class="ok">Checked Dec 8, 2026</span>':'<span class="chk">Still checking</span>'); }).join(' · ')+'</p>';
+}
+function cardHtml(c,extra){
+  return '<article class="card ccard" id="card'+c.n+'"><div class="top"><span class="num">'+c.n+'</span><h3>'+c.title+'</h3></div>'+
+   (extra?'<p class="match">'+extra+'</p>':'')+
+   c.lines.map(function(l){return '<p>'+l+'</p>';}).join('')+
+   '<p class="script"><strong>A friendly way to ask:</strong> '+c.script+'</p>'+
+   srcHtml(c)+'<p class="cats">'+c.cats.join(' · ')+' · <a class="share-link" data-subject="Community Connector correction: card '+c.n+'" href="#share">Something out of date? Send a correction</a></p></article>';
+}
+function render(){
+  var q=qEl.value.trim();
+  if(q){
+    var r=search(q);
+    if(!r || !r.res.length){ cardsEl.innerHTML=''; fbEl.hidden=false; noteEl.textContent=r?'No cards matched "'+q+'".':'Try a few more words.'; return; }
+    fbEl.hidden=true;
+    noteEl.textContent=r.res.length+' card'+(r.res.length>1?'s':'')+' matched, best first. Words we looked for: '+r.units.join(', ')+'.';
+    cardsEl.innerHTML=r.res.map(function(x){ return cardHtml(x.c,'Matched '+x.score+' of '+r.units.length+' word'+(r.units.length>1?'s':'')); }).join('');
+    return;
+  }
+  fbEl.hidden=true;
+  var list=C.filter(function(c){ return activeCat==='All'||c.cats.indexOf(activeCat)>-1; });
+  noteEl.textContent='Showing '+list.length+' of 38 cards'+(activeCat==='All'?'.':' in '+activeCat+'.');
+  cardsEl.innerHTML=list.map(function(c){return cardHtml(c);}).join('');
+}
+var chipsEl=document.getElementById('chips');
+chipsEl.innerHTML=CATS.map(function(c){ return '<button type="button" class="chip" aria-pressed="'+(c==='All')+'" data-cat="'+c+'">'+c+'</button>'; }).join('');
+chipsEl.addEventListener('click',function(e){
+  var b=e.target.closest('.chip'); if(!b) return;
+  activeCat=b.getAttribute('data-cat'); qEl.value='';
+  Array.prototype.forEach.call(chipsEl.children,function(x){ x.setAttribute('aria-pressed', String(x===b)); });
+  render();
+});
+qEl.addEventListener('input',function(){
+  if(qEl.value.trim()){ activeCat='All'; Array.prototype.forEach.call(chipsEl.children,function(x){ x.setAttribute('aria-pressed', String(x.getAttribute('data-cat')==='All')); }); }
+  render();
+});
+document.getElementById('clearq').addEventListener('click',function(){ qEl.value=''; render(); qEl.focus(); });
+render();
+
+/* ---------- brief + meetings (from data/updates.js) ---------- */
+(function(){
+  var U=window.CC_UPDATES;
+  var ml=document.getElementById('meetlist');
+  if(!U){ ml.innerHTML='<p>Meetings could not be loaded. Please check the <a href="https://spartanburgsc.portal.civicclerk.com">city meeting portal</a>.</p>'; return; }
+  document.getElementById('lastupdated').textContent=U.lastUpdatedLabel;
+  document.getElementById('briefdate').textContent=U.brief.date;
+  document.getElementById('briefbody').innerHTML=U.brief.html;
+  var today=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+  ml.innerHTML=U.meetings.map(function(m){
+    var cls='meet', badge='';
+    if(m.date===today) badge='<span class="when today">Today</span>';
+    else if(m.date<today){ cls+=' past'; badge='<span class="when past">Already happened</span>'; }
+    var body=m.html.replace(/<\/strong>/, '</strong>'+badge);
+    return '<div class="'+cls+'" data-date="'+m.date+'"><div class="date">'+m.dow+'<br>'+m.label+'<small>'+m.time+'</small></div><div>'+body+'</div></div>';
+  }).join('');
+})();
+
+/* ---------- "Email us" links (address assembled here as a light spam guard) ---------- */
+function contactAddress(){
+  var e=window.CC_UPDATES&&window.CC_UPDATES.contactEmail;
+  return (e&&e.user&&e.domain)?(e.user+String.fromCharCode(64)+e.domain):'';
+}
+var MAIL_BODY='Hello, neighbor here.\n\nWhat I would like to share (a tip, a question, or a correction):\n\n\nWhere you could confirm it (a link or document name, if I have one):\n\n\n(Please do not include other people\'s private information.)';
+function wireShare(){
+  var addr=contactAddress();
+  document.querySelectorAll('a.share-link').forEach(function(a){
+    if(addr){
+      var subj=a.getAttribute('data-subject')||'Community Connector tip';
+      a.href='mailto:'+addr+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(MAIL_BODY);
+    } else { a.href='#share'; }
+  });
+  document.querySelectorAll('.share-status').forEach(function(el){
+    el.textContent=addr?('Opens your email app, addressed to '+addr+'.'):'Email address coming soon.';
+  });
+}
+wireShare();
+new MutationObserver(function(){ if(contactAddress() && document.querySelector('#cards a.share-link[href="#share"]')) wireShare(); }).observe(document.getElementById('cards'),{childList:true});
+
+/* ---------- records-request letter ---------- */
+var LETTER=[
+'[Your name]',
+'[Your street address]',
+'[City, State ZIP]',
+'[Your phone number and/or email]',
+'',
+'[Date]',
+'',
+'Records Custodian (Freedom of Information Act request)',
+'Spartanburg Water',
+'(Commission of Public Works of the City of Spartanburg and',
+'Spartanburg Sanitary Sewer District)',
+'200 Commerce Street',
+'Spartanburg, SC 29306',
+'',
+'Copy to: Mayor Jerome Rice, ex officio member of the SSSD Commission',
+'(Jerome.Rice@cityofspartanburg.org)',
+'',
+'Re: Public records request about the November 18-22, 2026 water outage',
+'and systemwide Boil Water Advisory',
+'',
+'Dear Records Custodian,',
+'',
+'Thank you for your time and for the work Spartanburg Water does for our',
+'community. I am a neighbor and customer who was affected by the',
+'November 18-22, 2026 water outage and Boil Water Advisory. I appreciated',
+'the updates shared during the outage and the work of the crews who made',
+'the repair. I would like to better understand what happened, so that I can',
+'take part in conversations about how our community can help prevent',
+'something similar in the future.',
+'',
+'Under the South Carolina Freedom of Information Act, S.C. Code Title 30,',
+'Chapter 4, I respectfully request copies of the following public records:',
+'',
+'1. Any incident report, root-cause analysis, or after-action report about',
+'   the failure and repair of the 42-inch high service distribution line on',
+'   November 18-19, 2026.',
+'',
+'2. Inspection and maintenance records for that line for the past five',
+'   years.',
+'',
+'3. The presentation or materials Spartanburg Water\'s CEO gave to',
+'   Spartanburg City Council on November 23, 2026, and any outage-related',
+'   materials given to the Spartanburg Sanitary Sewer District Commission or',
+'   the Commission of Public Works on December 8, 2026.',
+'',
+'4. Correspondence with the South Carolina Department of Environmental',
+'   Services (SCDES) about the systemwide Boil Water Advisory of',
+'   November 18-22, 2026.',
+'',
+'If possible, I would prefer electronic copies (for example, PDF files sent',
+'by email). Before any work begins, please send me an estimate of any fees',
+'so that I can approve them. If it would help to narrow or clarify any part',
+'of this request, I would be glad to talk it through.',
+'',
+'I understand that S.C. Code Section 30-4-30(C) provides that a public body',
+'will notify the requester of its determination within ten days, not',
+'counting Saturdays, Sundays, and legal public holidays, of receiving a',
+'written request (or twenty such days for records more than 24 months old).',
+'',
+'Thank you again for your help. I look forward to hearing from you.',
+'',
+'Sincerely,',
+'',
+'[Your name]'
+].join('\n');
+var ta=document.getElementById('letter'), toast=document.getElementById('toast');
+ta.value=LETTER;
+function say(msg){ toast.textContent=msg; setTimeout(function(){ toast.textContent=''; },3500); }
+document.getElementById('copyLetter').addEventListener('click',function(){
+  var text=ta.value;
+  function fallback(){ ta.focus(); ta.select(); try{ document.execCommand('copy'); say('Copied. Paste it into your email or document.'); }catch(e){ say('Please select the text and copy it by hand.'); } }
+  if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(text).then(function(){ say('Copied. Paste it into your email or document.'); },fallback); } else fallback();
+});
+document.getElementById('dlLetter').addEventListener('click',function(){
+  var blob=new Blob([ta.value.replace(/\n/g,'\r\n')],{type:'text/plain;charset=utf-8'});
+  var a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='records-request-draft-spartanburg-water.txt';
+  document.body.appendChild(a); a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); },500);
+  say('Downloaded. Nothing was sent.');
+});
+document.getElementById('resetLetter').addEventListener('click',function(){ ta.value=LETTER; say('Draft reset.'); });
+
+})();
+</script>
+</body>
+</html>
