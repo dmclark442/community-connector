@@ -15,7 +15,7 @@ window.CC_UPDATES = {
   /* The brief: under 300 words, top two topics, one action for the week. */
   brief: {
     date: "Tuesday, December 8, 2026",
-    html: `<p><strong>1. Water outage follow-up.</strong> Spartanburg Water's SSSD Commission meets today, December 8, at 200 Commerce Street, with the Commission of Public Works meeting to follow (<a href="https://www.spartanburgwater.org/sssd-commission" target="_blank" rel="noopener">SSSD Commission page</a>). We could not open Spartanburg Water's outage page this morning, so any posted cause of the November 18 failure of the 42-inch line is <span class="chk">Still checking</span>.</p>
+    html: `<p><strong>1. Water outage follow-up.</strong> Spartanburg Water's SSSD Commission meets today, December 8, at 200 Commerce Street, with the Commission of Public Works meeting to follow (<a href="https://www.spartanburgwater.org/sssd-commission" target="_blank" rel="noopener">SSSD Commission page</a>). As of December 8, Spartanburg Water's <a href="https://www.spartanburgwater.org/sws-wide-water-outage-information" target="_blank" rel="noopener">outage information page</a> does not list a cause for the November 18 failure of the 42-inch line.</p>
       <p><strong>2. Big night on Monday, December 14.</strong> City Council meets at 5:30 PM in the County Council Chambers, 366 N Church St (<a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">city meeting portal</a>). County Council is also listed for that evening at 5:15 PM <span class="chk">Still checking</span>. The City Council agenda was not yet posted as of this morning.</p>
       <p><strong>Your one action this week:</strong> If you would like to speak at City Council on December 14, fill out the city's public comment form by 12 PM (noon) that day (<a href="https://www.cityofspartanburg.org/425/Agendas-Minutes" target="_blank" rel="noopener">Agendas and Minutes page</a>).</p>`
   },
@@ -23,7 +23,7 @@ window.CC_UPDATES = {
   /* Meetings and deadlines, in date order. date = YYYY-MM-DD (used to fade past items). */
   meetings: [
     { date: "2026-12-08", dow: "Tue", label: "Dec 8", time: "Time: Still checking",
-      html: `<strong>SSSD Commission, then Commission of Public Works</strong><br>Commission Chambers, 200 Commerce St. Forms to address the SSSD Commission are due by 12:00 p.m. (noon) the Thursday before the meeting. Meeting time <span class="chk">Still checking</span><br><a href="https://www.spartanburgwater.org/sssd-commission" target="_blank" rel="noopener">SSSD Commission page</a> <span class="chk">Still checking</span> (page would not open Dec 8)` },
+      html: `<strong>SSSD Commission, then Commission of Public Works</strong><br>Commission Chambers, 200 Commerce St. Forms to address the SSSD Commission are due by 12:00 p.m. (noon) the Thursday before the meeting. Meeting time <span class="chk">Still checking</span><br><a href="https://www.spartanburgwater.org/sssd-commission" target="_blank" rel="noopener">SSSD Commission page</a> <span class="ok">Checked Dec 8, 2026</span>` },
     { date: "2026-12-08", dow: "Tue", label: "Dec 8", time: "5:30 PM",
       html: `<strong>City Board of Zoning Appeals (BZA)</strong><br>650 Howard St · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 8, 2026</span>` },
     { date: "2026-12-10", dow: "Thu", label: "Dec 10", time: "5:30 PM",
