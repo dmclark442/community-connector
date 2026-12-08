@@ -95,6 +95,20 @@ footer{margin-top:40px;background:var(--g900);color:#dbeee3;padding:26px 0;font-
 footer a{color:#fff}
 details summary{cursor:pointer;font-weight:700;color:var(--g800)}
 .small{font-size:.88rem;color:var(--muted)}
+/* 7-day weather */
+.wx{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin:.4rem 0 .6rem}
+.wx .day{background:var(--g50);border:1px solid var(--line);border-radius:14px;padding:10px 6px;text-align:center}
+.wx .day.today{background:var(--g100);border-color:var(--g200)}
+.wx .dn{font-weight:700;color:var(--g900);font-size:.92rem}
+.wx .dd{font-size:.78rem;color:var(--muted)}
+.wx .ic{font-size:1.7rem;line-height:1.2;margin:4px 0 2px}
+.wx .desc{font-size:.8rem;color:var(--muted);min-height:2.3em;line-height:1.2}
+.wx .hi{font-weight:800;color:var(--ink);font-size:1.05rem}
+.wx .lo{color:var(--muted);font-weight:600}
+.wx .rain{font-size:.8rem;color:var(--teal);font-weight:600;margin-top:2px}
+@media (max-width:760px){
+  .wx{grid-template-columns:repeat(7,104px);overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+}
 @media (max-width:600px){
   body{font-size:16px}
   header.hero h1{font-size:1.8rem}
@@ -119,6 +133,7 @@ details summary{cursor:pointer;font-weight:700;color:var(--g800)}
 
 <nav class="pills" aria-label="Sections">
   <div class="wrap">
+    <a href="#weather">Weather</a>
     <a href="#profile">1 · Profile</a>
     <a href="#updates">2 · Community Updates</a>
     <a href="#meetings">3 · Meetings</a>
@@ -133,6 +148,16 @@ details summary{cursor:pointer;font-weight:700;color:var(--g800)}
 </nav>
 
 <main class="wrap">
+
+<!-- WEATHER: 7-day forecast, loaded live from Open-Meteo (free, no key). Scheduled updates do not edit this. -->
+<section id="weather">
+  <h2>This Week's Weather</h2>
+  <p class="lede">Seven-day forecast for Spartanburg. It refreshes on its own each time the page opens.</p>
+  <div class="card">
+    <div class="wx" id="wxdays" aria-live="polite"><p class="small">Loading the forecast&hellip;</p></div>
+    <p class="small">Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a>. For official watches, warnings, and advisories, see the <a href="https://forecast.weather.gov/MapClick.php?lat=34.9496&amp;lon=-81.932" target="_blank" rel="noopener">National Weather Service forecast for Spartanburg</a>.</p>
+  </div>
+</section>
 
 <!-- 1. CONNECTOR PROFILE -->
 <section id="profile">
@@ -528,6 +553,59 @@ details summary{cursor:pointer;font-weight:700;color:var(--g800)}
   </div>
 </footer>
 
+<script>
+/* ---------- 7-day weather (Open-Meteo, free, no key) ---------- */
+(function(){
+"use strict";
+var box=document.getElementById('wxdays'); if(!box) return;
+var NWS='https://forecast.weather.gov/MapClick.php?lat=34.9496&lon=-81.932';
+var API='https://api.open-meteo.com/v1/forecast?latitude=34.9496&longitude=-81.932'+
+  '&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max'+
+  '&temperature_unit=fahrenheit&timezone=America%2FNew_York&forecast_days=7';
+function wmo(c){ /* WMO weather code -> [icon, words] */
+  if(c===0) return ['☀️','Sunny'];
+  if(c===1) return ['🌤️','Mostly sunny'];
+  if(c===2) return ['⛅','Partly cloudy'];
+  if(c===3) return ['☁️','Cloudy'];
+  if(c===45||c===48) return ['🌫️','Fog'];
+  if(c>=51&&c<=55) return ['🌦️','Drizzle'];
+  if(c===56||c===57) return ['🧊','Freezing drizzle'];
+  if(c===61) return ['🌧️','Light rain'];
+  if(c===63) return ['🌧️','Rain'];
+  if(c===65) return ['🌧️','Heavy rain'];
+  if(c===66||c===67) return ['🧊','Freezing rain'];
+  if(c>=71&&c<=77) return ['🌨️','Snow'];
+  if(c>=80&&c<=82) return ['🌦️','Showers'];
+  if(c===85||c===86) return ['🌨️','Snow showers'];
+  if(c===95) return ['⛈️','Thunderstorms'];
+  if(c===96||c===99) return ['⛈️','Storms, hail'];
+  return ['🌡️','Mixed'];
+}
+var DN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+var MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+function fail(){
+  box.innerHTML='<p class="small">The forecast could not load right now. Please try again later, or see the <a href="'+NWS+'" target="_blank" rel="noopener">National Weather Service forecast</a>.</p>';
+}
+fetch(API).then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); }).then(function(d){
+  var w=d&&d.daily; if(!w||!w.time||!w.time.length) throw new Error('no data');
+  var out='';
+  for(var i=0;i<w.time.length;i++){
+    var p=w.time[i].split('-'), dt=new Date(+p[0],+p[1]-1,+p[2]);
+    var k=wmo(w.weather_code[i]);
+    var hi=Math.round(w.temperature_2m_max[i]), lo=Math.round(w.temperature_2m_min[i]);
+    var pr=w.precipitation_probability_max?w.precipitation_probability_max[i]:null;
+    var name=i===0?'Today':DN[dt.getDay()], date=MN[dt.getMonth()]+' '+dt.getDate();
+    out+='<div class="day'+(i===0?' today':'')+'" role="group" aria-label="'+name+', '+date+': '+k[1]+
+      ', high '+hi+', low '+lo+(pr!=null?', '+pr+' percent chance of rain':'')+'">'+
+      '<div class="dn">'+name+'</div><div class="dd">'+date+'</div>'+
+      '<div class="ic" aria-hidden="true">'+k[0]+'</div><div class="desc">'+k[1]+'</div>'+
+      '<div><span class="hi">'+hi+'&deg;</span> <span class="lo">'+lo+'&deg;</span></div>'+
+      (pr!=null?'<div class="rain">'+pr+'% rain</div>':'')+'</div>';
+  }
+  box.innerHTML=out;
+}).catch(fail);
+})();
+</script>
 <script src="data/updates.js"></script>
 <script>
 (function(){
