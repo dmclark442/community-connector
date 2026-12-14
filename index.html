@@ -335,6 +335,15 @@ details summary{cursor:pointer;font-weight:700;color:var(--g800)}
       <p><span class="tag q">QUESTION</span>The Sheriff's name as shown on the Sheriff's official site. <span class="chk">Still checking</span></p>
     </div>
     <div class="card">
+      <h3>Emergency management (SCEMD)</h3>
+      <p>We searched the news releases of the <a href="https://www.scemd.org/stay-informed/news-releases/" target="_blank" rel="noopener">South Carolina Emergency Management Division (SCEMD)</a> for Spartanburg. <span class="ok">Checked Dec 9, 2026</span></p>
+      <p><span class="tag rec">RECORD</span>None of SCEMD's 32 news releases from 2026 mention Spartanburg (<a href="https://www.scemd.org/stay-informed/news-releases/2026-news-releases/" target="_blank" rel="noopener">2026 news releases</a>).</p>
+      <p><span class="tag rec">RECORD</span>Oct 24, 2025: Spartanburg County Emergency Management sent Michael Brown to Alaska as a Mass Care Deputy to help after a severe storm (<a href="https://www.scemd.org/news/emergency-management-professionals-deployed-to-alaska-for-storm-response/" target="_blank" rel="noopener">SCEMD release</a>).</p>
+      <p><span class="tag rec">RECORD</span>Mar 2, 2025: Gov. McMaster declared a state of emergency because of wildfires. The State Fire Marshal reported crews responding to more than 175 wildfires, including in Spartanburg County (<a href="https://www.scemd.org/news/governor-henry-mcmaster-declares-state-of-emergency-due-to-wildfires/" target="_blank" rel="noopener">SCEMD release</a>).</p>
+      <p><span class="tag rec">RECORD</span>Hurricane Helene (2024): Spartanburg was one of the counties declared for FEMA Individual Assistance (<a href="https://www.scemd.org/news/hurricane-helene-assistance-for-survivors/" target="_blank" rel="noopener">Nov 5, 2024 release</a>). Spartanburg is named in 38 of SCEMD's 73 releases from 2024; the ones we read were Helene recovery notices.</p>
+      <p>Disaster preparedness questions: Spartanburg County Emergency Services, <a href="tel:+18645955365">864-595-5365</a> (see <a href="#card39">Who to Contact, card 39</a>). For an emergency, call 911.</p>
+    </div>
+    <div class="card">
       <h3>Elections</h3>
       <p><span class="tag rec">RECORD</span>The State House site says data from the Nov 3, 2026 election has not yet been updated (<a href="https://www.scstatehouse.gov/legislatorssearch.php" target="_blank" rel="noopener">source</a>).</p>
       <p><span class="tag q">QUESTION</span>SC-4 certification; the November 2027 city election seats, date, and filing window. <span class="chk">Still checking</span></p>
@@ -352,7 +361,7 @@ details summary{cursor:pointer;font-weight:700;color:var(--g800)}
 <section id="contact">
   <span class="secnum">5</span>
   <h2>Who to Contact</h2>
-  <p class="lede">38 friendly routing cards. Search in plain words, like "dead deer in the road" or "missed trash," or tap a category.</p>
+  <p class="lede">39 friendly routing cards. Search in plain words, like "dead deer in the road" or "missed trash," or tap a category.</p>
 
   <div class="card routing">
     <h3>Routing rule of thumb</h3>
@@ -367,7 +376,7 @@ details summary{cursor:pointer;font-weight:700;color:var(--g800)}
   </div>
 
   <div class="searchbar" role="search">
-    <label for="q" class="small" style="flex-basis:100%">Search all 38 cards</label>
+    <label for="q" class="small" style="flex-basis:100%">Search all 39 cards</label>
     <input id="q" type="search" placeholder="Try: dead deer in the road" autocomplete="off">
     <button class="btn light" id="clearq" type="button">Clear</button>
   </div>
@@ -468,6 +477,8 @@ details summary{cursor:pointer;font-weight:700;color:var(--g800)}
       <li><a href="https://www.scstatehouse.gov/" target="_blank" rel="noopener">SC Legislature</a> and <a href="https://www.scstatehouse.gov/legislatorssearch.php" target="_blank" rel="noopener">Find Your Legislator</a></li>
       <li><a href="https://www.scstatehouse.gov/code/t30c004.php" target="_blank" rel="noopener">SC Freedom of Information Act (Code Title 30, Chapter 4)</a></li>
       <li><a href="https://scvotes.gov" target="_blank" rel="noopener">SC Election Commission</a></li>
+      <li><a href="https://www.scemd.org/" target="_blank" rel="noopener">SC Emergency Management Division (SCEMD)</a>: <a href="https://www.scemd.org/stay-informed/emergency-alerts/" target="_blank" rel="noopener">sign up for emergency alerts</a></li>
+      <li><a href="https://www.spartanburgoes.org/" target="_blank" rel="noopener">Spartanburg County Office of Emergency Services</a></li>
     </ul></div>
   </div>
 </section>
@@ -641,7 +652,7 @@ function M(addr){ return '<a href="mailto:'+addr+'">'+addr+'</a>'; }
 function L(url,label){ return '<a href="'+url+'" target="_blank" rel="noopener">'+label+'</a>'; }
 var CHK='<span class="chk">Still checking</span>';
 
-/* ---------- the 38 contact cards ---------- */
+/* ---------- the 39 contact cards ---------- */
 var C=[
 /* ROADS AND STREETS */
 {n:1,cats:['Roads'],title:'Pothole, street repair, curb, or sidewalk on a city street',
@@ -907,7 +918,15 @@ var C=[
  lines:['See '+'<a href="#reps">Meet Your Representatives</a>'+', and look up any address at '+L('https://www.scstatehouse.gov/legislatorssearch.php','Find Your Legislator')+'.',
   'U.S. Rep. William Timmons (SC-4) · '+L('https://timmons.house.gov/','timmons.house.gov')+' · '+T('202-225-6030','(202) 225-6030')],
  script:'"I am a constituent at [address]. I would like to share my view on [bill or issue] / I need help with [a state or federal agency problem]."',
- src:[['https://www.scstatehouse.gov/legislatorssearch.php','SC Legislature','v'],['https://www.house.gov/representatives','house.gov','v']]}
+ src:[['https://www.scstatehouse.gov/legislatorssearch.php','SC Legislature','v'],['https://www.house.gov/representatives','house.gov','v']]},
+{n:39,cats:['Police/Fire/Animals'],title:'Disaster preparedness and county emergency management (for an emergency, call 911)',
+ kw:'disaster preparedness emergency management hurricane tornado storm flood wildfire earthquake shelter evacuation fema cert alerts scemd emergency services',
+ lines:['Spartanburg County Emergency Services, 175 Community College Dr, Spartanburg, SC 29301 · '+T('864-595-5365'),
+  'Director Doug Bryson · '+M('dbryson@spartanburgcounty.org'),
+  'Emergency Management Coordinator Robbie Swofford · '+M('rswofford@spartanburgcounty.org'),
+  'County website: '+L('https://www.spartanburgoes.org/','Spartanburg County Office of Emergency Services')+'. Statewide alerts, shelters, and closings: '+L('https://www.scemd.org/','SCEMD')+'.'],
+ script:'"I live at [address]. Where can I find [shelter information / preparedness help / emergency alerts] for Spartanburg County?"',
+ src:[['https://www.scemd.org/who-we-are/county-emergency-managers/','SCEMD County Emergency Managers','v','Dec 9, 2026']]}
 ];
 
 var CATS=['All','Roads','Water','Trash','Permits','Tax','Voting','Schools','Police/Fire/Animals','Parks','State/Federal'];
@@ -991,7 +1010,7 @@ function render(){
   }
   fbEl.hidden=true;
   var list=C.filter(function(c){ return activeCat==='All'||c.cats.indexOf(activeCat)>-1; });
-  noteEl.textContent='Showing '+list.length+' of 38 cards'+(activeCat==='All'?'.':' in '+activeCat+'.');
+  noteEl.textContent='Showing '+list.length+' of '+C.length+' cards'+(activeCat==='All'?'.':' in '+activeCat+'.');
   cardsEl.innerHTML=list.map(function(c){return cardHtml(c);}).join('');
 }
 var chipsEl=document.getElementById('chips');
