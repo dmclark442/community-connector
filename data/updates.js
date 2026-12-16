@@ -5,8 +5,8 @@
  * anything not confirmed on an official page says "Still checking". Never invent a phone, email, or URL.
  */
 window.CC_UPDATES = {
-  lastUpdated: "2026-12-14",
-  lastUpdatedLabel: "Monday, December 14, 2026",
+  lastUpdated: "2026-12-16",
+  lastUpdatedLabel: "Wednesday, December 16, 2026",
 
   /* The site's contact address for neighbor tips, split in two as a light spam guard.
      The page joins them with "@". Owner's site address (not a personal address). */
@@ -14,11 +14,11 @@ window.CC_UPDATES = {
 
   /* The brief: under 300 words, top two topics, one action for the week. */
   brief: {
-    date: "Monday, December 14, 2026",
-    html: `<p><strong>1. City Council meets tonight, Monday, December 14, in a different place.</strong> <strong>RECORD:</strong> the agenda posted Friday puts the 5:30 PM meeting in the Spartanburg Co. School District 7 Board Chambers, 610 Dupre Drive, not 366 N Church St (<a href="https://spartanburgsc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2949,plainText=false)" target="_blank" rel="noopener">agenda PDF</a>). One City portal listing still shows 366 N Church St, so check the agenda before you go. On the agenda: a Community Impact Award, the 2026 City Employees of the Year, a transit update, staff and Council updates, and two closed-door executive sessions, one on "Project Maple," which the agenda calls a potential residential development project, and one on a contractual agreement. No ordinances or resolutions are listed for a vote. County Council is also listed for this evening at 5:15 PM <span class="chk">Still checking</span></p>
-      <p><strong>2. Water follow-up.</strong> <strong>RECORD:</strong> the Spartanburg Sanitary Sewer District Commission's page says its 2027 meeting dates, starting January 19, are subject to approval at that meeting, and that the April, May and June dates may change (<a href="https://www.spartanburgwater.org/sssd-commission" target="_blank" rel="noopener">SSSD Commission page</a>). The earlier meeting-schedule item on this site said January 26; it now says January 19. The new 2027-2029 water and sewer rates are <span class="chk">Still checking</span> (see Community Updates #1).</p>
-      <p><strong>Also this week:</strong> School District 1's board meets tonight at 7:00 PM (<a href="https://www.spart1.org/page/board-of-trustees" target="_blank" rel="noopener">agenda</a>). The City's Planning Commission meets Thursday, December 17 at 5:30 PM, 650 Howard St.</p>
-      <p><strong>Your one action this week:</strong> If you would like to speak at City Council tonight, the city's public comment form is due by 12 PM (noon) today. Under City Code Sec. 2-57, each speaker gets two minutes (<a href="https://www.cityofspartanburg.org/425/Agendas-Minutes" target="_blank" rel="noopener">Agendas and Minutes page</a>).</p>`
+    date: "Wednesday, December 16, 2026",
+    html: `<p><strong>1. Planning Commission meets Thursday, December 17.</strong> <strong>RECORD:</strong> the City meeting portal lists the Planning Commission for 5:30 PM at 650 Howard St (<a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a>). No agenda or packet is posted there yet, so what it will take up is <span class="chk">Still checking</span></p>
+      <p><strong>2. After Monday's City Council meeting.</strong> <strong>RECORD:</strong> the portal shows no minutes or vote results yet for the December 14 meeting, so this site does not report what happened there. The next regular Council meeting on the portal is Monday, January 11, 2027, 5:30 PM, at 366 N Church St. January 25 is expected from the City's 2027 calendar but is not on the portal yet (<a href="https://www.cityofspartanburg.org/DocumentCenter/View/3476/City-Calendar-2027" target="_blank" rel="noopener">City Calendar 2027</a>). <strong>PATTERN:</strong> there is no Council meeting on the portal between now and January 11.</p>
+      <p><strong>Also this week:</strong> there is no regular trash pickup on Friday, December 25 (see the <a href="https://www.cityofspartanburg.org/163/Recycling" target="_blank" rel="noopener">City's Recycling page</a>). Spartanburg Water's news and SSSD Commission pages could not be opened in this check, so the 2027-2029 water and sewer rates stay <span class="chk">Still checking</span></p>
+      <p><strong>Your one action this week:</strong> Before Christmas, look up your shifted pickup day on the City's Recycling page so your cart is out on the right morning.</p>`
   },
 
   /* Meetings and deadlines, in date order. date = YYYY-MM-DD (used to fade past items). */
