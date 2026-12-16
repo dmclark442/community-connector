@@ -33,6 +33,24 @@ header.hero p{max-width:720px}
 .disclaimer{background:rgba(255,255,255,.14);border-radius:14px;padding:10px 14px;font-size:.92rem;max-width:760px}
 .hero-row{display:flex;gap:18px;flex-wrap:wrap;align-items:stretch;margin-top:16px}
 .hero-row .disclaimer{flex:1 1 380px}
+/* Holiday wreaths beside the header (added by script only from Nov 25 to Jan 6). Gold bow, no red: red is kept for the 911 box. */
+header.hero{position:relative;overflow:hidden}
+.wreath{position:absolute;top:22px;width:150px;height:150px;pointer-events:none;filter:drop-shadow(0 3px 4px rgba(0,0,0,.35))}
+.wreath.left{left:max(10px,calc(50% - 520px - 168px))}
+.wreath.right{right:max(10px,calc(50% - 520px - 168px))}
+.wreath .light{animation:twinkle var(--d,1.8s) ease-in-out var(--delay,0s) infinite}
+.wreath .glow{filter:blur(3px)}
+@keyframes twinkle{0%,100%{opacity:1}45%{opacity:.25}60%{opacity:.4}}
+@media (prefers-reduced-motion:reduce){.wreath .light{animation:none}}
+@media (max-width:1380px){
+  header.hero.festive .wrap{padding-left:128px;padding-right:128px}
+  .wreath{width:108px;height:108px}
+}
+@media (max-width:760px){
+  header.hero.festive{padding-top:78px}
+  header.hero.festive .wrap{padding-left:18px;padding-right:18px}
+  .wreath{width:64px;height:64px;top:8px}
+}
 /* The ONLY red element on the page */
 .box911{flex:0 1 300px;background:#b3261e;color:#fff;border-radius:14px;padding:12px 16px;font-size:.95rem}
 .box911 strong{font-size:1.25rem}
@@ -133,6 +151,61 @@ details summary{cursor:pointer;font-weight:700;color:var(--g800)}
     </div>
   </div>
 </header>
+<script>
+/* Holiday wreaths with twinkling lights, one on each side of the header.
+   Drawn here so they appear only in season (Nov 25 to Jan 6) and come down on their own. */
+(function(){
+  var now=new Date(), m=now.getMonth()+1, d=now.getDate();
+  if(!((m===11&&d>=25)||m===12||(m===1&&d<=6))) return;
+  var header=document.querySelector('header.hero'); if(!header) return;
+  var NS='http://www.w3.org/2000/svg', seed=7;
+  function rnd(){ seed=(seed*9301+49297)%233280; return seed/233280; }
+  function el(tag,attrs,parent){ var e=document.createElementNS(NS,tag); for(var k in attrs) e.setAttribute(k,attrs[k]); if(parent) parent.appendChild(e); return e; }
+  function wreath(side){
+    seed=7;
+    var svg=el('svg',{viewBox:'0 0 200 200','class':'wreath '+side,'aria-hidden':'true',focusable:'false'});
+    var greens=['#2f7d4f','#1f5f3a','#3e9a5f','#276b44','#4aa96c'];
+    var leaves=el('g',{},svg);
+    for(var ring=0;ring<3;ring++){
+      var r=[52,62,72][ring], n=[34,40,44][ring];
+      for(var i=0;i<n;i++){
+        var a=(i/n)*Math.PI*2+ring*0.21+(rnd()-.5)*.08;
+        var x=100+Math.cos(a)*(r+(rnd()-.5)*5), y=100+Math.sin(a)*(r+(rnd()-.5)*5);
+        var rot=a*180/Math.PI+90+(rnd()-.5)*50;
+        el('ellipse',{cx:x.toFixed(1),cy:y.toFixed(1),rx:(11+rnd()*4).toFixed(1),ry:(4+rnd()*1.6).toFixed(1),fill:greens[Math.floor(rnd()*greens.length)],transform:'rotate('+rot.toFixed(0)+' '+x.toFixed(1)+' '+y.toFixed(1)+')'},leaves);
+      }
+    }
+    /* pine cones */
+    [[-2.3,'#7a4e2d'],[-0.6,'#6b4426'],[3.6,'#7a4e2d']].forEach(function(p){
+      el('ellipse',{cx:(100+Math.cos(p[0])*62).toFixed(1),cy:(100+Math.sin(p[0])*62).toFixed(1),rx:5,ry:7.5,fill:p[1],transform:'rotate('+(p[0]*57.3).toFixed(0)+' '+(100+Math.cos(p[0])*62).toFixed(1)+' '+(100+Math.sin(p[0])*62).toFixed(1)+')'},svg);
+    });
+    /* lights: a soft glow plus a bright bulb, each twinkling on its own rhythm */
+    var colors=['#fff4c2','#ffd34d','#9fd3ff','#fff4c2','#ffb347'];
+    var count=16;
+    for(var j=0;j<count;j++){
+      var t=(j/count)*Math.PI*2-Math.PI/2+0.1;
+      if(Math.abs(t-Math.PI/2)<0.42) continue; /* leave room for the bow */
+      var rr=j%2?57:68, lx=100+Math.cos(t)*rr, ly=100+Math.sin(t)*rr, c=colors[j%colors.length];
+      var g=el('g',{'class':'light',style:'--d:'+(1.3+rnd()*1.6).toFixed(2)+'s;--delay:-'+(rnd()*2.5).toFixed(2)+'s'},svg);
+      el('circle',{'class':'glow',cx:lx.toFixed(1),cy:ly.toFixed(1),r:7.5,fill:c,opacity:.75},g);
+      el('circle',{cx:lx.toFixed(1),cy:ly.toFixed(1),r:3.6,fill:c},g);
+      el('circle',{cx:(lx-1).toFixed(1),cy:(ly-1).toFixed(1),r:1.2,fill:'#fff'},g);
+    }
+    /* gold bow at the bottom */
+    var bow=el('g',{},svg);
+    el('path',{d:'M98 164 L84 196 L92 191 L97 199 L103 166 Z',fill:'#b8860b'},bow);
+    el('path',{d:'M102 164 L116 196 L108 191 L103 199 L97 166 Z',fill:'#c9971a'},bow);
+    el('path',{d:'M100 160 C83 141 60 146 65 163 C70 178 90 171 100 162 Z',fill:'#d4a72c',stroke:'#9c7410','stroke-width':1.5},bow);
+    el('path',{d:'M100 160 C117 141 140 146 135 163 C130 178 110 171 100 162 Z',fill:'#e0b43a',stroke:'#9c7410','stroke-width':1.5},bow);
+    el('ellipse',{cx:100,cy:161,rx:7,ry:8,fill:'#b8860b',stroke:'#8a6408','stroke-width':1.2},bow);
+    el('path',{d:'M74 158 C80 152 88 153 93 158',fill:'none',stroke:'#f6dd8a','stroke-width':1.6,'stroke-linecap':'round',opacity:.8},bow);
+    return svg;
+  }
+  header.classList.add('festive');
+  header.appendChild(wreath('left'));
+  header.appendChild(wreath('right'));
+})();
+</script>
 
 <nav class="pills" aria-label="Sections">
   <div class="wrap">
