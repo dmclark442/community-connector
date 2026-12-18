@@ -5,8 +5,8 @@
  * anything not confirmed on an official page says "Still checking". Never invent a phone, email, or URL.
  */
 window.CC_UPDATES = {
-  lastUpdated: "2026-12-16",
-  lastUpdatedLabel: "Wednesday, December 16, 2026",
+  lastUpdated: "2026-12-18",
+  lastUpdatedLabel: "Friday, December 18, 2026",
 
   /* The site's contact address for neighbor tips, split in two as a light spam guard.
      The page joins them with "@". Owner's site address (not a personal address). */
@@ -14,11 +14,11 @@ window.CC_UPDATES = {
 
   /* The brief: under 300 words, top two topics, one action for the week. */
   brief: {
-    date: "Wednesday, December 16, 2026",
-    html: `<p><strong>1. Planning Commission meets Thursday, December 17.</strong> <strong>RECORD:</strong> the City meeting portal lists the Planning Commission for 5:30 PM at 650 Howard St (<a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a>). No agenda or packet is posted there yet, so what it will take up is <span class="chk">Still checking</span></p>
-      <p><strong>2. After Monday's City Council meeting.</strong> <strong>RECORD:</strong> the portal shows no minutes or vote results yet for the December 14 meeting, so this site does not report what happened there. The next regular Council meeting on the portal is Monday, January 11, 2027, 5:30 PM, at 366 N Church St. January 25 is expected from the City's 2027 calendar but is not on the portal yet (<a href="https://www.cityofspartanburg.org/DocumentCenter/View/3476/City-Calendar-2027" target="_blank" rel="noopener">City Calendar 2027</a>). <strong>PATTERN:</strong> there is no Council meeting on the portal between now and January 11.</p>
-      <p><strong>Also this week:</strong> <strong>RECORD:</strong> Spartanburg Water has posted minutes from both boards' November 17 rate and fee meetings (<a href="https://www.spartanburgwater.org/files/files/MinutesWater_Called_Special_Meeting_Nov.23_and_Nov.17_RatesandFees_2026.pdf" target="_blank" rel="noopener">water board minutes</a> · <a href="https://www.spartanburgwater.org/files/files/Minutes_Sewer_Rate_and_Fee_November2026.pdf" target="_blank" rel="noopener">sewer board minutes</a>). This site has not read them yet, so the 2027-2029 rates stay <span class="chk">Still checking</span> <strong>Coming up:</strong> no regular trash pickup on Friday, December 25 (see the <a href="https://www.cityofspartanburg.org/163/Recycling" target="_blank" rel="noopener">City's Recycling page</a>).</p>
-      <p><strong>Your one action this week:</strong> Before Christmas, look up your shifted pickup day on the City's Recycling page so your cart is out on the right morning.</p>`
+    date: "Friday, December 18, 2026",
+    html: `<p><strong>1. Jones Road hearing Monday, December 21.</strong> <strong>QUESTION:</strong> a public hearing notice lists Monday at 3:00 PM for the SC 1 Mining Site development agreement at 300 Jones Road (<a href="https://www.noticeregistry.com/south-carolina/notice/public-hearing-spartanburg-669048" target="_blank" rel="noopener">hearing notice</a>). News reports say it passed second reading December 14 and still needs a third and final reading. <strong>RECORD:</strong> the county Agenda Center shows no December 21 agenda yet, so the time and place are <span class="chk">Still checking</span> (<a href="https://www.spartanburgcounty.gov/agendacenter" target="_blank" rel="noopener">County Agenda Center</a>).</p>
+      <p><strong>2. Three AIB data centers.</strong> <strong>QUESTION:</strong> AIB and news reports say County Council unanimously gave final approval December 14 to the CLT2, CLT3 and CLT4 agreements. <strong>RECORD:</strong> the Agenda Center lists the December 14 agenda but no minutes yet, so this site is not reporting the vote as settled until the minutes post (<a href="https://www.spartanburgcounty.gov/agendacenter" target="_blank" rel="noopener">County Agenda Center</a>).</p>
+      <p><strong>Coming up:</strong> <strong>RECORD:</strong> no regular trash pickup on Friday, December 25 (see the <a href="https://www.cityofspartanburg.org/163/Recycling" target="_blank" rel="noopener">City's Recycling page</a> for shifted pickup days).</p>
+      <p><strong>Your one action this week:</strong> check the County Agenda Center over the weekend for the December 21 agenda before you plan to attend.</p>`
   },
 
   /* Meetings and deadlines, in date order. date = YYYY-MM-DD (used to fade past items). */
@@ -39,28 +39,30 @@ window.CC_UPDATES = {
       html: `<strong>School District 1 Board of Trustees</strong><br>The agenda is posted. Regular meetings are held at the district administrative office, 121 Wheeler St, Campobello. Next after this: Feb 8 (no January meeting).<br><a href="https://www.spart1.org/page/board-of-trustees" target="_blank" rel="noopener">District 1 Board of Trustees page</a> <span class="ok">Checked Dec 9, 2026</span>` },
     { date: "2026-12-17", dow: "Thu", label: "Dec 17", time: "5:30 PM",
       html: `<strong>City Planning Commission</strong><br>650 Howard St · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 9, 2026</span>` },
+    { date: "2026-12-21", dow: "Mon", label: "Dec 21", time: "3:00 PM",
+      html: `<strong>Spartanburg County Council: Jones Road hearing</strong><br><strong>QUESTION:</strong> a public hearing notice lists 3:00 PM for the SC 1 Mining Site development agreement, 300 Jones Road. No county agenda is posted yet, so time and place are <span class="chk">Still checking</span> Please confirm with the county before you go.<br><a href="https://www.noticeregistry.com/south-carolina/notice/public-hearing-spartanburg-669048" target="_blank" rel="noopener">Hearing notice</a> · <a href="https://www.spartanburgcounty.gov/agendacenter" target="_blank" rel="noopener">County Agenda Center</a> <span class="ok">Checked Dec 17, 2026</span>` },
     { date: "2026-12-25", dow: "Fri", label: "Dec 25", time: "Holiday",
       html: `<strong>No regular trash pickup on Christmas Day</strong> (also none on New Year's Day, Fri Jan 1, 2027). See the shifted pickup days on the <a href="https://www.cityofspartanburg.org/163/Recycling" target="_blank" rel="noopener">city's Recycling page</a>. <span class="ok">Checked Dec 8, 2026</span>` },
     { date: "2027-01-04", dow: "Mon", label: "Jan 4", time: "6:00 PM",
       html: `<strong>School District 4 Board of Trustees</strong><br>Woodruff High School, room 130, 1501 Cross Anchor Rd, Woodruff. (No December meeting.)<br><a href="https://www.spartanburg4.org/departments/school-board/school-board-meeting-dates" target="_blank" rel="noopener">District 4 meeting dates</a> <span class="ok">Checked Dec 9, 2026</span>` },
     { date: "2027-01-05", dow: "Tue", label: "Jan 5", time: "5:30 PM",
-      html: `<strong>City Design Review Board (DRB)</strong><br>650 Howard St · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 9, 2026</span>` },
+      html: `<strong>City Design Review Board (DRB)</strong><br>650 Howard St · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 18, 2026</span>` },
     { date: "2027-01-05", dow: "Tue", label: "Jan 5", time: "6:00 PM",
       html: `<strong>School District 7 Board of Trustees</strong><br>District Administration Building, 610 Dupre Dr. To speak, sign up the day of the meeting at the District Office or call 864-594-4405. Livestreamed on Zoom; the link is posted 24 hours before. (No December meeting.)<br><a href="https://www.spartanburg7.org/page/school-board/" target="_blank" rel="noopener">District 7 School Board page</a> <span class="ok">Checked Dec 9, 2026</span>` },
     { date: "2027-01-11", dow: "Mon", label: "Jan 11", time: "5:30 PM",
-      html: `<strong>Spartanburg City Council</strong><br>366 N Church St · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 9, 2026</span>` },
+      html: `<strong>Spartanburg City Council</strong><br>366 N Church St · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 18, 2026</span>` },
     { date: "2027-01-11", dow: "Mon", label: "Jan 11", time: "7:00 PM",
       html: `<strong>School District 3 and School District 6 Boards</strong> (two separate meetings)<br>District 3: district administration office, 3535 Clifton Glendale Rd. District 6: Board Conference Room, 1390 Cavalier Way, Roebuck.<br><a href="https://www.spartanburg3.org/o/scsd3/page/board-meeting-dates" target="_blank" rel="noopener">District 3 meeting dates</a> · <a href="https://www.spart6.org/apps/pages/index.jsp?uREC_ID=990876&amp;type=d&amp;pREC_ID=1306843" target="_blank" rel="noopener">District 6 meeting schedule</a> <span class="ok">Checked Dec 9, 2026</span>` },
     { date: "2027-01-12", dow: "Tue", label: "Jan 12", time: "5:30 PM",
-      html: `<strong>City Board of Zoning Appeals (BZA)</strong><br>650 Howard St · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 9, 2026</span><br><strong>Same day:</strong> the SC General Assembly convenes (see Filing and Session).` },
+      html: `<strong>City Board of Zoning Appeals (BZA)</strong><br>650 Howard St · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 18, 2026</span><br><strong>Same day:</strong> the SC General Assembly convenes (see Filing and Session).` },
     { date: "2027-01-12", dow: "Tue", label: "Jan 12", time: "Time: Still checking",
       html: `<strong>School District 2 Board of Trustees</strong><br>Listed on the district's board portal. The time is not posted yet; the November meeting started at 7:00 PM at the District Two Administrative Office, 3231 Old Furnace Rd. <span class="chk">Still checking</span><br><a href="https://spart2.community.diligentoneplatform.com/portal/" target="_blank" rel="noopener">District 2 board portal</a> <span class="ok">Checked Dec 9, 2026</span>` },
     { date: "2027-01-14", dow: "Thu", label: "Jan 14", time: "5:30 PM",
-      html: `<strong>City HARB</strong><br>650 Howard St · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 9, 2026</span>` },
+      html: `<strong>City HARB</strong><br>650 Howard St · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 18, 2026</span>` },
     { date: "2027-01-19", dow: "Tue", label: "Jan 19", time: "Proposed",
       html: `<strong>SSSD Commission</strong> (proposed first meeting of 2027)<br>200 Commerce St. The SSSD Commission page lists the 2027 dates as "subject to approval at the January 19, 2027 meeting" (then Feb 23, Mar 23, Apr 27, May 25, Jun 22, no July, Aug 24, Sep 21, Oct 26, no November, Dec 7), and says the April, May and June dates may be amended. The Commission of Public Works meetings follow the SSSD meetings. The start time is <span class="chk">Still checking</span><br><a href="https://www.spartanburgwater.org/sssd-commission" target="_blank" rel="noopener">SSSD Commission page</a> <span class="ok">Checked Dec 11, 2026</span>` },
     { date: "2027-01-21", dow: "Thu", label: "Jan 21", time: "5:30 PM",
-      html: `<strong>City Planning Commission</strong><br>650 Howard St · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 9, 2026</span>` },
+      html: `<strong>City Planning Commission</strong><br>650 Howard St · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 18, 2026</span>` },
     { date: "2027-01-25", dow: "Mon", label: "Jan 25", time: "Expected",
       html: `<strong>Spartanburg City Council</strong> (expected)<br>The city's 2027 calendar says "City Council Meetings are the 2nd and 4th Monday of the month," so Jan 25 is expected. Not yet on the meeting portal. <span class="chk">Still checking</span><br><a href="https://www.cityofspartanburg.org/DocumentCenter/View/3476/City-Calendar-2027" target="_blank" rel="noopener">City Calendar 2027 (PDF)</a>` },
     { date: "2027-01-25", dow: "Mon", label: "Jan 25", time: "6:30 PM",
@@ -68,23 +70,23 @@ window.CC_UPDATES = {
     { date: "2027-02-01", dow: "Mon", label: "Feb 1", time: "6 PM / 7 PM",
       html: `<strong>School District 4 (6:00 PM) and School District 6 (7:00 PM) Boards</strong><br>District 4: Woodruff High School, room 130. District 6: 1390 Cavalier Way, Roebuck.<br><a href="https://www.spartanburg4.org/departments/school-board/school-board-meeting-dates" target="_blank" rel="noopener">District 4 meeting dates</a> · <a href="https://www.spart6.org/apps/pages/index.jsp?uREC_ID=990876&amp;type=d&amp;pREC_ID=1306843" target="_blank" rel="noopener">District 6 meeting schedule</a> <span class="ok">Checked Dec 9, 2026</span>` },
     { date: "2027-02-02", dow: "Tue", label: "Feb 2", time: "5:30 PM",
-      html: `<strong>City Design Review Board (DRB)</strong><br>650 Howard St · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 9, 2026</span>` },
+      html: `<strong>City Design Review Board (DRB)</strong><br>650 Howard St · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 18, 2026</span>` },
     { date: "2027-02-02", dow: "Tue", label: "Feb 2", time: "6:00 PM",
       html: `<strong>School District 7 Board of Trustees</strong><br>610 Dupre Dr. Livestreamed on Zoom; the link is posted 24 hours before.<br><a href="https://www.spartanburg7.org/page/school-board/" target="_blank" rel="noopener">District 7 School Board page</a> <span class="ok">Checked Dec 9, 2026</span>` },
     { date: "2027-02-08", dow: "Mon", label: "Feb 8", time: "5:30 PM",
-      html: `<strong>Spartanburg City Council</strong><br>366 N Church St · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 9, 2026</span>` },
+      html: `<strong>Spartanburg City Council</strong><br>366 N Church St · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 18, 2026</span>` },
     { date: "2027-02-08", dow: "Mon", label: "Feb 8", time: "7:00 PM",
       html: `<strong>School District 1 Board of Trustees</strong><br><a href="https://www.spart1.org/page/board-of-trustees" target="_blank" rel="noopener">District 1 Board of Trustees page</a> <span class="ok">Checked Dec 9, 2026</span>` },
     { date: "2027-02-09", dow: "Tue", label: "Feb 9", time: "5:30 PM",
-      html: `<strong>City Board of Zoning Appeals (BZA)</strong><br>650 Howard St · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 9, 2026</span>` },
+      html: `<strong>City Board of Zoning Appeals (BZA)</strong><br>650 Howard St · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 18, 2026</span>` },
     { date: "2027-02-09", dow: "Tue", label: "Feb 9", time: "Time: Still checking",
       html: `<strong>School District 2 Board of Trustees</strong><br>Listed on the board portal; time not yet posted. <span class="chk">Still checking</span><br><a href="https://spart2.community.diligentoneplatform.com/portal/" target="_blank" rel="noopener">District 2 board portal</a> <span class="ok">Checked Dec 9, 2026</span>` },
     { date: "2027-02-11", dow: "Thu", label: "Feb 11", time: "5:30 PM",
-      html: `<strong>City HARB</strong><br>650 Howard St · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 9, 2026</span>` },
+      html: `<strong>City HARB</strong><br>650 Howard St · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 18, 2026</span>` },
     { date: "2027-02-15", dow: "Mon", label: "Feb 15", time: "7:00 PM",
       html: `<strong>School District 3 Board of Trustees</strong><br><a href="https://www.spartanburg3.org/o/scsd3/page/board-meeting-dates" target="_blank" rel="noopener">District 3 meeting dates</a> <span class="ok">Checked Dec 9, 2026</span>` },
     { date: "2027-02-18", dow: "Thu", label: "Feb 18", time: "5:30 PM",
-      html: `<strong>City Planning Commission</strong><br>650 Howard St · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 9, 2026</span>` },
+      html: `<strong>City Planning Commission</strong><br>650 Howard St · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 18, 2026</span>` },
     { date: "2027-02-22", dow: "Mon", label: "Feb 22", time: "6:30 PM",
       html: `<strong>School District 5 Board of Trustees</strong><br>Duncan Elementary School unless otherwise noted.<br><a href="https://spart5.schoolboard.net/node/3677" target="_blank" rel="noopener">District 5 2026-27 meeting dates</a> <span class="ok">Checked Dec 9, 2026</span>` },
     { date: "2027-11-01", dow: "Nov", label: "2027", time: "Date: Still checking",
