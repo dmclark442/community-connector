@@ -5,8 +5,8 @@
  * anything not confirmed on an official page says "Still checking". Never invent a phone, email, or URL.
  */
 window.CC_UPDATES = {
-  lastUpdated: "2026-12-16",
-  lastUpdatedLabel: "Wednesday, December 16, 2026",
+  lastUpdated: "2026-12-18",
+  lastUpdatedLabel: "Friday, December 18, 2026",
 
   /* The site's contact address for neighbor tips, split in two as a light spam guard.
      The page joins them with "@". Owner's site address (not a personal address). */
@@ -14,11 +14,11 @@ window.CC_UPDATES = {
 
   /* The brief: under 300 words, top two topics, one action for the week. */
   brief: {
-    date: "Wednesday, December 16, 2026",
-    html: `<p><strong>1. Planning Commission meets Thursday, December 17.</strong> <strong>RECORD:</strong> the City meeting portal lists the Planning Commission for 5:30 PM at 650 Howard St (<a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a>). No agenda or packet is posted there yet, so what it will take up is <span class="chk">Still checking</span></p>
-      <p><strong>2. After Monday's City Council meeting.</strong> <strong>RECORD:</strong> the portal shows no minutes or vote results yet for the December 14 meeting, so this site does not report what happened there. The next regular Council meeting on the portal is Monday, January 11, 2027, 5:30 PM, at 366 N Church St. January 25 is expected from the City's 2027 calendar but is not on the portal yet (<a href="https://www.cityofspartanburg.org/DocumentCenter/View/3476/City-Calendar-2027" target="_blank" rel="noopener">City Calendar 2027</a>). <strong>PATTERN:</strong> there is no Council meeting on the portal between now and January 11.</p>
-      <p><strong>Also this week:</strong> <strong>RECORD:</strong> Spartanburg Water has posted minutes from both boards' November 17 rate and fee meetings (<a href="https://www.spartanburgwater.org/files/files/MinutesWater_Called_Special_Meeting_Nov.23_and_Nov.17_RatesandFees_2026.pdf" target="_blank" rel="noopener">water board minutes</a> · <a href="https://www.spartanburgwater.org/files/files/Minutes_Sewer_Rate_and_Fee_November2026.pdf" target="_blank" rel="noopener">sewer board minutes</a>). This site has not read them yet, so the 2027-2029 rates stay <span class="chk">Still checking</span> <strong>Coming up:</strong> no regular trash pickup on Friday, December 25 (see the <a href="https://www.cityofspartanburg.org/163/Recycling" target="_blank" rel="noopener">City's Recycling page</a>).</p>
-      <p><strong>Your one action this week:</strong> Before Christmas, look up your shifted pickup day on the City's Recycling page so your cart is out on the right morning.</p>`
+    date: "Friday, December 18, 2026",
+    html: `<p><strong>1. Jones Road hearing Monday, December 21.</strong> <strong>QUESTION:</strong> a public hearing notice lists Monday at 3:00 PM for the SC 1 Mining Site development agreement at 300 Jones Road (<a href="https://www.noticeregistry.com/south-carolina/notice/public-hearing-spartanburg-669048" target="_blank" rel="noopener">hearing notice</a>). News reports say it passed second reading December 14 and still needs a third and final reading. <strong>RECORD:</strong> the county Agenda Center shows no December 21 agenda yet, so the time and place are <span class="chk">Still checking</span> (<a href="https://www.spartanburgcounty.gov/agendacenter" target="_blank" rel="noopener">County Agenda Center</a>).</p>
+      <p><strong>2. Three AIB data centers.</strong> <strong>QUESTION:</strong> AIB and news reports say County Council unanimously gave final approval December 14 to the CLT2, CLT3 and CLT4 agreements. <strong>RECORD:</strong> the Agenda Center lists the December 14 agenda but no minutes yet, so this site is not reporting the vote as settled until the minutes post (<a href="https://www.spartanburgcounty.gov/agendacenter" target="_blank" rel="noopener">County Agenda Center</a>).</p>
+      <p><strong>Coming up:</strong> <strong>RECORD:</strong> no regular trash pickup on Friday, December 25 (see the <a href="https://www.cityofspartanburg.org/163/Recycling" target="_blank" rel="noopener">City's Recycling page</a> for shifted pickup days).</p>
+      <p><strong>Your one action this week:</strong> check the County Agenda Center over the weekend for the December 21 agenda before you plan to attend.</p>`
   },
 
   /* Meetings and deadlines, in date order. date = YYYY-MM-DD (used to fade past items). */
@@ -39,6 +39,8 @@ window.CC_UPDATES = {
       html: `<strong>School District 1 Board of Trustees</strong><br>The agenda is posted. Regular meetings are held at the district administrative office, 121 Wheeler St, Campobello. Next after this: Feb 8 (no January meeting).<br><a href="https://www.spart1.org/page/board-of-trustees" target="_blank" rel="noopener">District 1 Board of Trustees page</a> <span class="ok">Checked Dec 9, 2026</span>` },
     { date: "2026-12-17", dow: "Thu", label: "Dec 17", time: "5:30 PM",
       html: `<strong>City Planning Commission</strong><br>650 Howard St · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 9, 2026</span>` },
+    { date: "2026-12-21", dow: "Mon", label: "Dec 21", time: "3:00 PM",
+      html: `<strong>Spartanburg County Council: Jones Road hearing</strong><br><strong>QUESTION:</strong> a public hearing notice lists 3:00 PM for the SC 1 Mining Site development agreement, 300 Jones Road. No county agenda is posted yet, so time and place are <span class="chk">Still checking</span> Please confirm with the county before you go.<br><a href="https://www.noticeregistry.com/south-carolina/notice/public-hearing-spartanburg-669048" target="_blank" rel="noopener">Hearing notice</a> · <a href="https://www.spartanburgcounty.gov/agendacenter" target="_blank" rel="noopener">County Agenda Center</a> <span class="ok">Checked Dec 17, 2026</span>` },
     { date: "2026-12-25", dow: "Fri", label: "Dec 25", time: "Holiday",
       html: `<strong>No regular trash pickup on Christmas Day</strong> (also none on New Year's Day, Fri Jan 1, 2027). See the shifted pickup days on the <a href="https://www.cityofspartanburg.org/163/Recycling" target="_blank" rel="noopener">city's Recycling page</a>. <span class="ok">Checked Dec 8, 2026</span>` },
     { date: "2027-01-04", dow: "Mon", label: "Jan 4", time: "6:00 PM",
