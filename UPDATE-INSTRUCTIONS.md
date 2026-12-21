@@ -14,6 +14,8 @@ The owner approves every update by merging a pull request. Nothing goes live wit
    - Contact cards and roster: only when the official page shows a different name, phone, email, or address.
    - The "Checked" date badges for items re-confirmed in this run.
 
+Never change, move or remove the sponsors (the "Sponsored by" line in the header note and the "Thank you to our sponsors" block in the footer). Only the site's owner changes those.
+
 Keep every change as small as possible, so the pull request is easy to read on a phone.
 
 ## Rules (from the Connector Profile; obey all of them)

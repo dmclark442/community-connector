@@ -33,6 +33,7 @@ header.hero p{max-width:720px}
 .disclaimer{background:rgba(255,255,255,.14);border-radius:14px;padding:10px 14px;font-size:.92rem;max-width:760px}
 .hero-row{display:flex;gap:18px;flex-wrap:wrap;align-items:stretch;margin-top:16px}
 .hero-row .disclaimer{flex:1 1 380px}
+.disclaimer a{color:#fff}
 /* Holiday wreaths beside the header (added by script only from Nov 25 to Jan 6). Gold bow, no red: red is kept for the 911 box. */
 header.hero{position:relative;overflow:hidden}
 .wreath{position:absolute;top:22px;width:150px;height:150px;pointer-events:none;filter:drop-shadow(0 3px 4px rgba(0,0,0,.35))}
@@ -114,6 +115,15 @@ textarea#letter{width:100%;min-height:520px;font:15px/1.5 ui-monospace,SFMono-Re
 .legend span{margin-right:10px}
 footer{margin-top:40px;background:var(--g900);color:#dbeee3;padding:26px 0;font-size:.92rem}
 footer a{color:#fff}
+/* Sponsors: in the footer, kept quieter than the civic content */
+.sponsors{border-top:1px solid rgba(255,255,255,.18);margin-top:18px;padding-top:16px}
+.sponsors h2{color:#fff;font-size:1.05rem;margin:0 0 4px}
+.sponsors .note{margin:0 0 12px;opacity:.85}
+.sponsor-row{display:flex;flex-wrap:wrap;gap:12px}
+.sponsor{flex:1 1 260px;display:block;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:12px 14px;text-decoration:none;color:#dbeee3}
+.sponsor:hover,.sponsor:focus-visible{background:rgba(255,255,255,.14)}
+.sponsor strong{display:block;color:#fff;font-size:1.05rem}
+.sponsor .url{display:block;font-size:.85rem;text-decoration:underline;margin-top:4px;color:#fff}
 details summary{cursor:pointer;font-weight:700;color:var(--g800)}
 .small{font-size:.88rem;color:var(--muted)}
 /* 7-day weather */
@@ -146,7 +156,7 @@ details summary{cursor:pointer;font-weight:700;color:var(--g800)}
     <h1>Welcome, neighbor</h1>
     <p>This is a friendly place to find out what our local governments are working on, who represents you, and how to reach the right office. Everything here is about helping neighbors take part in our community, in about five minutes a day.</p>
     <div class="hero-row">
-      <div class="disclaimer"><strong>Please note:</strong> Community Connector is an independent, neighbor-made guide. It is <strong>not</strong> an official City of Spartanburg or Spartanburg County website. Last updated <span id="lastupdated">December 8, 2026</span>. Each fact links to its official source so you can check it yourself.</div>
+      <div class="disclaimer"><strong>Please note:</strong> Community Connector is an independent, neighbor-made guide. It is <strong>not</strong> an official City of Spartanburg or Spartanburg County website. Last updated <span id="lastupdated">December 8, 2026</span>. Each fact links to its official source so you can check it yourself. Sponsored by <a href="#sponsors">Are We Working and Eventstatapp</a>.</div>
       <div class="box911" role="note" aria-label="Emergency"><strong>Emergency? Call <a href="tel:911">911</a>.</strong><br>Fire, medical, crime in progress, or a gas smell (leave the area first). Non-emergency police or sheriff dispatch: <a href="tel:+18645962222">864-596-2222</a>.</div>
     </div>
   </div>
@@ -646,6 +656,22 @@ details summary{cursor:pointer;font-weight:700;color:var(--g800)}
 <footer>
   <div class="wrap">
     <p><strong>Community Connector</strong> is an independent, neighbor-made guide for the City of Spartanburg and Spartanburg County, South Carolina. It is not an official government website and is not affiliated with the City, the County, Spartanburg Water, or any school district.</p>
+    <div class="sponsors" id="sponsors">
+      <h2>Thank you to our sponsors</h2>
+      <p class="note">Sponsors help cover the cost of running this site. They have no say in what it covers or says.</p>
+      <div class="sponsor-row">
+        <a class="sponsor" href="https://areweworking.org/" target="_blank" rel="sponsored noopener">
+          <strong>Are We Working</strong>
+          One link that tells staff, members or families whether you're open, delayed or closed, with alerts when it changes. For businesses, schools, churches and nonprofits.
+          <span class="url">areweworking.org</span>
+        </a>
+        <a class="sponsor" href="https://eventstatapp.com/" target="_blank" rel="sponsored noopener">
+          <strong>Eventstatapp</strong>
+          Live race-day status pages for the public, contestants and staff, with text alerts the moment anything changes.
+          <span class="url">eventstatapp.com</span>
+        </a>
+      </div>
+    </div>
     <p>Facts researched December 8, 2026. Things change, so please confirm on the linked official source before you rely on any detail. Emergencies: call 911.</p>
   </div>
 </footer>
