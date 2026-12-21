@@ -8,7 +8,7 @@ The owner approves every update by merging a pull request. Nothing goes live wit
 1. **`data/updates.js`** on every run:
    - `lastUpdated` and `lastUpdatedLabel`: today's date (Eastern Time).
    - `brief`: a new brief. **Under 300 words, the top two topics, one concrete action for the week.**
-   - `meetings`: add newly posted meetings and deadlines, update times or agenda status, and remove items more than 14 days in the past.
+   - `meetings`: add newly posted meetings and deadlines, update times or agenda status, and remove items more than 5 days in the past (for example, on Dec 21 remove anything dated Dec 15 or earlier).
 2. **`index.html`**, only when an official source shows a change:
    - Community Updates, Topics, Open Questions (resolve an item only when a primary document settles it).
    - Contact cards and roster: only when the official page shows a different name, phone, email, or address.
