@@ -23,20 +23,6 @@ window.CC_UPDATES = {
 
   /* Meetings and deadlines, in date order. date = YYYY-MM-DD (used to fade past items). */
   meetings: [
-    { date: "2026-12-08", dow: "Tue", label: "Dec 8", time: "2:15 PM",
-      html: `<strong>SSSD Commission, then Commission of Public Works</strong><br>Commission Chambers, 200 Commerce St. The SSSD agenda listed a resolution setting sewer rates for 2027-2029.<br><a href="https://www.spartanburgwater.org/files/files/AgendaSewerDecember2026.pdf" target="_blank" rel="noopener">SSSD Dec 8 agenda (PDF)</a> · <a href="https://www.spartanburgwater.org/sssd-commission" target="_blank" rel="noopener">SSSD Commission page</a> <span class="ok">Checked Dec 9, 2026</span>` },
-    { date: "2026-12-08", dow: "Tue", label: "Dec 8", time: "5:30 PM",
-      html: `<strong>City Board of Zoning Appeals (BZA)</strong><br>650 Howard St · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 8, 2026</span>` },
-    { date: "2026-12-10", dow: "Thu", label: "Dec 10", time: "5:30 PM",
-      html: `<strong>City HARB (Board of Architectural Design and Historic Review)</strong><br>650 Howard St · Agenda and packet posted · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 9, 2026</span>` },
-    { date: "2026-12-11", dow: "Fri", label: "Dec 11", time: "8:00 AM",
-      html: `<strong>School District 5 Board: called meeting and Policy Committee</strong><br>District Five Administrative Office, 100 N. Danzler Rd, Duncan. Action item: "Consideration of Guaranteed Maximum Price #3 for the Replacement Duncan Elementary School of the Arts." The Policy Committee will review the Board Member Code of Ethics policy.<br><a href="https://spart5.schoolboard.net/node/3691" target="_blank" rel="noopener">Meeting notice and agenda</a> <span class="ok">Checked Dec 9, 2026</span>` },
-    { date: "2026-12-14", dow: "Mon", label: "Dec 14", time: "5:30 PM",
-      html: `<strong>Spartanburg City Council</strong><br><strong>New location:</strong> Spartanburg Co. School District 7 Board Chambers, 610 Dupre Drive (per the agenda posted Dec 11). Items include a transit update and executive sessions on "Project Maple" (a potential residential development) and a contractual agreement. To speak during public comment, submit the online form by 12 PM (noon) the day of the meeting.<br><a href="https://spartanburgsc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2949,plainText=false)" target="_blank" rel="noopener">Dec 14 agenda (PDF)</a> · <a href="https://www.cityofspartanburg.org/425/Agendas-Minutes" target="_blank" rel="noopener">Agendas and Minutes (public comment form)</a> <span class="ok">Checked Dec 14, 2026</span>` },
-    { date: "2026-12-14", dow: "Mon", label: "Dec 14", time: "5:15 PM",
-      html: `<strong>Spartanburg County Council</strong> (listed as the last regular meeting of 2026)<br>Council Chambers, 366 N Church St. <span class="chk">Still checking</span> Please confirm with the county before you go.<br><a href="https://www.spartanburgcounty.gov/DocumentCenter/View/105628/Council-Council-Meeting-Schedule-2026" target="_blank" rel="noopener">County Council meeting schedule 2026</a>` },
-    { date: "2026-12-14", dow: "Mon", label: "Dec 14", time: "7:00 PM",
-      html: `<strong>School District 1 Board of Trustees</strong><br>The agenda is posted. Regular meetings are held at the district administrative office, 121 Wheeler St, Campobello. Next after this: Feb 8 (no January meeting).<br><a href="https://www.spart1.org/page/board-of-trustees" target="_blank" rel="noopener">District 1 Board of Trustees page</a> <span class="ok">Checked Dec 9, 2026</span>` },
     { date: "2026-12-17", dow: "Thu", label: "Dec 17", time: "5:30 PM",
       html: `<strong>City Planning Commission</strong><br>650 Howard St · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 9, 2026</span>` },
     { date: "2026-12-21", dow: "Mon", label: "Dec 21", time: "3:00 PM",
