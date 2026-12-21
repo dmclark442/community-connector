@@ -5,8 +5,8 @@
  * anything not confirmed on an official page says "Still checking". Never invent a phone, email, or URL.
  */
 window.CC_UPDATES = {
-  lastUpdated: "2026-12-18",
-  lastUpdatedLabel: "Friday, December 18, 2026",
+  lastUpdated: "2026-12-21",
+  lastUpdatedLabel: "Monday, December 21, 2026",
 
   /* The site's contact address for neighbor tips, split in two as a light spam guard.
      The page joins them with "@". Owner's site address (not a personal address). */
@@ -14,11 +14,11 @@ window.CC_UPDATES = {
 
   /* The brief: under 300 words, top two topics, one action for the week. */
   brief: {
-    date: "Friday, December 18, 2026",
-    html: `<p><strong>1. Jones Road hearing Monday, December 21.</strong> <strong>QUESTION:</strong> a public hearing notice lists Monday at 3:00 PM for the SC 1 Mining Site development agreement at 300 Jones Road (<a href="https://www.noticeregistry.com/south-carolina/notice/public-hearing-spartanburg-669048" target="_blank" rel="noopener">hearing notice</a>). News reports say it passed second reading December 14 and still needs a third and final reading. <strong>RECORD:</strong> the county Agenda Center shows no December 21 agenda yet, so the time and place are <span class="chk">Still checking</span> (<a href="https://www.spartanburgcounty.gov/agendacenter" target="_blank" rel="noopener">County Agenda Center</a>).</p>
-      <p><strong>2. Three AIB data centers.</strong> <strong>QUESTION:</strong> AIB and news reports say County Council unanimously gave final approval December 14 to the CLT2, CLT3 and CLT4 agreements. <strong>RECORD:</strong> the Agenda Center lists the December 14 agenda but no minutes yet, so this site is not reporting the vote as settled until the minutes post (<a href="https://www.spartanburgcounty.gov/agendacenter" target="_blank" rel="noopener">County Agenda Center</a>).</p>
-      <p><strong>Coming up:</strong> <strong>RECORD:</strong> no regular trash pickup on Friday, December 25 (see the <a href="https://www.cityofspartanburg.org/163/Recycling" target="_blank" rel="noopener">City's Recycling page</a> for shifted pickup days).</p>
-      <p><strong>Your one action this week:</strong> check the County Agenda Center over the weekend for the December 21 agenda before you plan to attend.</p>`
+    date: "Monday, December 21, 2026",
+    html: `<p><strong>1. Jones Road hearing today, December 21.</strong> <strong>RECORD:</strong> County Council meets today at 3:00 PM in Council Chambers, 366 North Church Street, for a special meeting. The posted agenda lists a public hearing on the SC 1 Mining Site LLC development agreement for 300 Jones Road, then third reading of that ordinance. Public comment on the hearing is limited to 30 minutes total, five minutes per speaker (<a href="https://sc-spartanburgcounty.civicplus.com/AgendaCenter/ViewFile/Agenda/_12212026-2063?packet=true" target="_blank" rel="noopener">Dec 21 agenda packet</a>).</p>
+      <p><strong>2. Community benefit payments.</strong> <strong>RECORD:</strong> the same agenda directs $4,915,500 in current-year community benefit payments to 46 organizations, including $1 million for City of Spartanburg park improvements and $1 million for Spartanburg Memorial Auditorium, with presentations to recipients (<a href="https://sc-spartanburgcounty.civicplus.com/AgendaCenter/ViewFile/Agenda/_12212026-2063?packet=true" target="_blank" rel="noopener">Dec 21 agenda packet</a>).</p>
+      <p><strong>Coming up:</strong> <strong>RECORD:</strong> Spartanburg Water's posted 2027 rate schedule raises a typical in-city bill about $1.75 a month for water and $1.99 for sewer (5/8-inch meter, 5,600 gallons). Outside-city water rises about $2.95 (<a href="https://www.spartanburgwater.org/water-sewer-rates" target="_blank" rel="noopener">2027 rates</a>). No regular trash pickup Friday, December 25.</p>
+      <p><strong>Your one action this week:</strong> if Jones Road matters to you, be in Council Chambers before 3:00 PM today or watch on the county YouTube channel listed in the agenda.</p>`
   },
 
   /* Meetings and deadlines, in date order. date = YYYY-MM-DD (used to fade past items). */
@@ -40,7 +40,7 @@ window.CC_UPDATES = {
     { date: "2026-12-17", dow: "Thu", label: "Dec 17", time: "5:30 PM",
       html: `<strong>City Planning Commission</strong><br>650 Howard St · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 9, 2026</span>` },
     { date: "2026-12-21", dow: "Mon", label: "Dec 21", time: "3:00 PM",
-      html: `<strong>Spartanburg County Council: Jones Road hearing</strong><br><strong>QUESTION:</strong> a public hearing notice lists 3:00 PM for the SC 1 Mining Site development agreement, 300 Jones Road. No county agenda is posted yet, so time and place are <span class="chk">Still checking</span> Please confirm with the county before you go.<br><a href="https://www.noticeregistry.com/south-carolina/notice/public-hearing-spartanburg-669048" target="_blank" rel="noopener">Hearing notice</a> · <a href="https://www.spartanburgcounty.gov/agendacenter" target="_blank" rel="noopener">County Agenda Center</a> <span class="ok">Checked Dec 17, 2026</span>` },
+      html: `<strong>Spartanburg County Council: Jones Road hearing</strong><br><strong>RECORD:</strong> special meeting, Council Chambers, 366 North Church Street. Public hearing on the SC 1 Mining Site LLC development agreement for 300 Jones Road (30 minutes total, five minutes per speaker), then third reading. The agenda also directs $4,915,500 in community benefit payments to 46 organizations.<br><a href="https://sc-spartanburgcounty.civicplus.com/AgendaCenter/ViewFile/Agenda/_12212026-2063?packet=true" target="_blank" rel="noopener">Dec 21 agenda packet</a> <span class="ok">Checked Dec 20, 2026</span>` },
     { date: "2026-12-25", dow: "Fri", label: "Dec 25", time: "Holiday",
       html: `<strong>No regular trash pickup on Christmas Day</strong> (also none on New Year's Day, Fri Jan 1, 2027). See the shifted pickup days on the <a href="https://www.cityofspartanburg.org/163/Recycling" target="_blank" rel="noopener">city's Recycling page</a>. <span class="ok">Checked Dec 8, 2026</span>` },
     { date: "2027-01-04", dow: "Mon", label: "Jan 4", time: "6:00 PM",
