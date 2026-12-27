@@ -5,8 +5,8 @@
  * anything not confirmed on an official page says "Still checking". Never invent a phone, email, or URL.
  */
 window.CC_UPDATES = {
-  lastUpdated: "2026-12-21",
-  lastUpdatedLabel: "Monday, December 21, 2026",
+  lastUpdated: "2026-12-28",
+  lastUpdatedLabel: "Monday, December 28, 2026",
 
   /* The site's contact address for neighbor tips, split in two as a light spam guard.
      The page joins them with "@". Owner's site address (not a personal address). */
@@ -14,19 +14,14 @@ window.CC_UPDATES = {
 
   /* The brief: under 300 words, top two topics, one action for the week. */
   brief: {
-    date: "Monday, December 21, 2026",
-    html: `<p><strong>1. Jones Road hearing today, December 21.</strong> <strong>RECORD:</strong> County Council meets today at 3:00 PM in Council Chambers, 366 North Church Street, for a special meeting. The posted agenda lists a public hearing on the SC 1 Mining Site LLC development agreement for 300 Jones Road, then third reading of that ordinance. Public comment on the hearing is limited to 30 minutes total, five minutes per speaker (<a href="https://sc-spartanburgcounty.civicplus.com/AgendaCenter/ViewFile/Agenda/_12212026-2063?packet=true" target="_blank" rel="noopener">Dec 21 agenda packet</a>).</p>
-      <p><strong>2. Community benefit payments.</strong> <strong>RECORD:</strong> the same agenda directs $4,915,500 in current-year community benefit payments to 46 organizations, including $1 million for City of Spartanburg park improvements and $1 million for Spartanburg Memorial Auditorium, with presentations to recipients (<a href="https://sc-spartanburgcounty.civicplus.com/AgendaCenter/ViewFile/Agenda/_12212026-2063?packet=true" target="_blank" rel="noopener">Dec 21 agenda packet</a>).</p>
-      <p><strong>Coming up:</strong> <strong>RECORD:</strong> Spartanburg Water's posted 2027 rate schedule raises a typical in-city bill about $1.75 a month for water and $1.99 for sewer (5/8-inch meter, 5,600 gallons). Outside-city water rises about $2.95 (<a href="https://www.spartanburgwater.org/water-sewer-rates" target="_blank" rel="noopener">2027 rates</a>). No regular trash pickup Friday, December 25.</p>
-      <p><strong>Your one action this week:</strong> if Jones Road matters to you, be in Council Chambers before 3:00 PM today or watch on the county YouTube channel listed in the agenda.</p>`
+    date: "Monday, December 28, 2026",
+    html: `<p><strong>1. Jones Road data center, final reading.</strong> <strong>RECORD:</strong> County Council's December 21 special-meeting agenda listed third reading of the SC 1 Mining Site development agreement for 300 Jones Road, and a resolution allocating current-year community benefit payments (<a href="https://sc-spartanburgcounty.civicplus.com/AgendaCenter/ViewFile/Agenda/_12212026-2063?packet=true" target="_blank" rel="noopener">Dec 21 agenda packet</a>). <strong>QUESTION:</strong> The final community-benefit total and recipient count as adopted. The agenda figure was $4,915,500 across 46 organizations, but the resolution was reported adopted as amended, so the final total is Still checking until the minutes or adopted resolution post.</p>
+      <p><strong>2. Holiday closures this week.</strong> <strong>RECORD:</strong> The county's holiday page lists Christmas closures December 24, 25, and 28, so county offices are closed today, Monday, December 28 (<a href="https://www.spartanburgcounty.gov/564/County-Holidays" target="_blank" rel="noopener">County Holidays</a>). <strong>RECORD:</strong> The county landfill and recycling centers close for New Year's Eve and New Year's Day, Thursday, December 31 and Friday, January 1 (<a href="https://www.spartanburgcounty.gov/493/Landfill-and-Recycling-Center-Hours" target="_blank" rel="noopener">Landfill and Recycling Center Hours</a>). <strong>RECORD:</strong> Spartanburg Water's official page publishes the 2027 water and sewer rates, effective January 1; a typical in-city sewer bill rises about $1.99 a month (<a href="https://www.spartanburgwater.org/water-sewer-rates" target="_blank" rel="noopener">2027 rates</a>).</p>
+      <p><strong>Your one action this week:</strong> If you need a county office, go Tuesday, not Monday, and plan recycling around the December 31 to January 1 closure. December 14 AIB minutes and December 8 water minutes: Still checking.</p>`
   },
 
   /* Meetings and deadlines, in date order. date = YYYY-MM-DD (used to fade past items). */
   meetings: [
-    { date: "2026-12-17", dow: "Thu", label: "Dec 17", time: "5:30 PM",
-      html: `<strong>City Planning Commission</strong><br>650 Howard St · <a href="https://spartanburgsc.portal.civicclerk.com" target="_blank" rel="noopener">City meeting portal</a> <span class="ok">Checked Dec 9, 2026</span>` },
-    { date: "2026-12-21", dow: "Mon", label: "Dec 21", time: "3:00 PM",
-      html: `<strong>Spartanburg County Council: Jones Road hearing</strong><br><strong>RECORD:</strong> special meeting, Council Chambers, 366 North Church Street. Public hearing on the SC 1 Mining Site LLC development agreement for 300 Jones Road (30 minutes total, five minutes per speaker), then third reading. The agenda also directs $4,915,500 in community benefit payments to 46 organizations.<br><a href="https://sc-spartanburgcounty.civicplus.com/AgendaCenter/ViewFile/Agenda/_12212026-2063?packet=true" target="_blank" rel="noopener">Dec 21 agenda packet</a> <span class="ok">Checked Dec 20, 2026</span>` },
     { date: "2026-12-25", dow: "Fri", label: "Dec 25", time: "Holiday",
       html: `<strong>No regular trash pickup on Christmas Day</strong> (also none on New Year's Day, Fri Jan 1, 2027). See the shifted pickup days on the <a href="https://www.cityofspartanburg.org/163/Recycling" target="_blank" rel="noopener">city's Recycling page</a>. <span class="ok">Checked Dec 8, 2026</span>` },
     { date: "2027-01-04", dow: "Mon", label: "Jan 4", time: "6:00 PM",
