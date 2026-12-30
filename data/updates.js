@@ -5,8 +5,8 @@
  * anything not confirmed on an official page says "Still checking". Never invent a phone, email, or URL.
  */
 window.CC_UPDATES = {
-  lastUpdated: "2026-12-28",
-  lastUpdatedLabel: "Monday, December 28, 2026",
+  lastUpdated: "2026-12-30",
+  lastUpdatedLabel: "Wednesday, December 30, 2026",
 
   /* The site's contact address for neighbor tips, split in two as a light spam guard.
      The page joins them with "@". Owner's site address (not a personal address). */
@@ -14,10 +14,10 @@ window.CC_UPDATES = {
 
   /* The brief: under 300 words, top two topics, one action for the week. */
   brief: {
-    date: "Monday, December 28, 2026",
-    html: `<p><strong>1. Jones Road data center, final reading.</strong> <strong>RECORD:</strong> County Council's December 21 special-meeting agenda listed third reading of the SC 1 Mining Site development agreement for 300 Jones Road, and a resolution allocating current-year community benefit payments (<a href="https://sc-spartanburgcounty.civicplus.com/AgendaCenter/ViewFile/Agenda/_12212026-2063?packet=true" target="_blank" rel="noopener">Dec 21 agenda packet</a>). <strong>QUESTION:</strong> The final community-benefit total and recipient count as adopted. The agenda figure was $4,915,500 across 46 organizations, but the resolution was reported adopted as amended, so the final total is Still checking until the minutes or adopted resolution post.</p>
-      <p><strong>2. Holiday closures this week.</strong> <strong>RECORD:</strong> The county's holiday page lists Christmas closures December 24, 25, and 28, so county offices are closed today, Monday, December 28 (<a href="https://www.spartanburgcounty.gov/564/County-Holidays" target="_blank" rel="noopener">County Holidays</a>). <strong>RECORD:</strong> The county landfill and recycling centers close for New Year's Eve and New Year's Day, Thursday, December 31 and Friday, January 1 (<a href="https://www.spartanburgcounty.gov/493/Landfill-and-Recycling-Center-Hours" target="_blank" rel="noopener">Landfill and Recycling Center Hours</a>). <strong>RECORD:</strong> Spartanburg Water's official page publishes the 2027 water and sewer rates, effective January 1; a typical in-city sewer bill rises about $1.99 a month (<a href="https://www.spartanburgwater.org/water-sewer-rates" target="_blank" rel="noopener">2027 rates</a>).</p>
-      <p><strong>Your one action this week:</strong> If you need a county office, go Tuesday, not Monday, and plan recycling around the December 31 to January 1 closure. December 14 AIB minutes and December 8 water minutes: Still checking.</p>`
+    date: "Wednesday, December 30, 2026",
+    html: `<p><strong>1. Cold-weather shelter, two nights left.</strong> <strong>QUESTION:</strong> Spartanburg County's extreme cold weather shelter at the Northwest Center, 701 Saxon Avenue, is reported open tonight and Thursday night, December 30 and 31, from 7 p.m. to 7:30 a.m. Guests must arrive on the 6:30 p.m. bus from 150 S. Forest Street (no walk-ins); a cot, blanket and meal are provided, and officials ask people who can stay at Miracle Hill or another shelter to go there first (<a href="https://dailyspartanburg.com/news/2026-12-29/cold-weather-shelter" target="_blank" rel="noopener">Daily Spartanburg, Dec 29</a>; <a href="https://www.herespartanburg.com/2026/12/30/spartanburg-sc-cold-weather-shelter-through-dec-31/" target="_blank" rel="noopener">Here Spartanburg, Dec 30</a>). No county page confirming this was found, so it is Still checking.</p>
+      <p><strong>2. AIB community-benefit payment coming due.</strong> <strong>QUESTION:</strong> Reporting on the December 14 AIB approvals says the agreements require a $1 million county payment on or before January 7, 2027 (<a href="https://www.wssbradio.org/news-from-south-carolina/2026-12-15/six-data-centers-now-planned-for-spartanburg-county?_amp=true" target="_blank" rel="noopener">WSSB/SC Public Radio, Dec 15</a>), while other reporting put $3 million due before January 2 (<a href="https://dailyspartanburg.com/local-news/editions/12-15-2026" target="_blank" rel="noopener">Daily Spartanburg, Dec 15</a>). The December 14 County Council minutes still have not turned up, so the amount and date are Still checking until the minutes or adopted agreements post.</p>
+      <p><strong>Your one action this week:</strong> If you know someone who needs a warm place Wednesday or Thursday night, please pass along the 6:30 p.m. bus from 150 S. Forest Street. December 14 AIB minutes and December 8 water minutes: Still checking.</p>`
   },
 
   /* Meetings and deadlines, in date order. date = YYYY-MM-DD (used to fade past items). */
