@@ -5,8 +5,8 @@
  * anything not confirmed on an official page says "Still checking". Never invent a phone, email, or URL.
  */
 window.CC_UPDATES = {
-  lastUpdated: "2026-12-30",
-  lastUpdatedLabel: "Wednesday, December 30, 2026",
+  lastUpdated: "2027-01-01",
+  lastUpdatedLabel: "Friday, January 1, 2027",
 
   /* The site's contact address for neighbor tips, split in two as a light spam guard.
      The page joins them with "@". Owner's site address (not a personal address). */
@@ -14,16 +14,14 @@ window.CC_UPDATES = {
 
   /* The brief: under 300 words, top two topics, one action for the week. */
   brief: {
-    date: "Wednesday, December 30, 2026",
-    html: `<p><strong>1. Cold-weather shelter, two nights left.</strong> <strong>QUESTION:</strong> Spartanburg County's extreme cold weather shelter at the Northwest Center, 701 Saxon Avenue, is reported open tonight and Thursday night, December 30 and 31, from 7 p.m. to 7:30 a.m. Guests must arrive on the 6:30 p.m. bus from 150 S. Forest Street (no walk-ins); a cot, blanket and meal are provided, and officials ask people who can stay at Miracle Hill or another shelter to go there first (<a href="https://dailyspartanburg.com/news/2026-12-29/cold-weather-shelter" target="_blank" rel="noopener">Daily Spartanburg, Dec 29</a>; <a href="https://www.herespartanburg.com/2026/12/30/spartanburg-sc-cold-weather-shelter-through-dec-31/" target="_blank" rel="noopener">Here Spartanburg, Dec 30</a>). No county page confirming this was found, so it is Still checking.</p>
-      <p><strong>2. AIB community-benefit payment coming due.</strong> <strong>QUESTION:</strong> Reporting on the December 14 AIB approvals says the agreements require a $1 million county payment on or before January 7, 2027 (<a href="https://www.wssbradio.org/news-from-south-carolina/2026-12-15/six-data-centers-now-planned-for-spartanburg-county?_amp=true" target="_blank" rel="noopener">WSSB/SC Public Radio, Dec 15</a>), while other reporting put $3 million due before January 2 (<a href="https://dailyspartanburg.com/local-news/editions/12-15-2026" target="_blank" rel="noopener">Daily Spartanburg, Dec 15</a>). The December 14 County Council minutes still have not turned up, so the amount and date are Still checking until the minutes or adopted agreements post.</p>
-      <p><strong>Your one action this week:</strong> If you know someone who needs a warm place Wednesday or Thursday night, please pass along the 6:30 p.m. bus from 150 S. Forest Street. December 14 AIB minutes and December 8 water minutes: Still checking.</p>`
+    date: "Friday, January 1, 2027",
+    html: `<p><strong>1. AIB community-benefit money: a deadline lands tomorrow, and the amounts still don't line up.</strong> <strong>QUESTION:</strong> At the Dec. 14 County Council meeting, AIB's Pierre DuBois said: "The first three million is due by January second," part of $39 million in community benefit payments from the three new projects (<a href="https://opensouthcarolina.org" target="_blank" rel="noopener">Dec. 14 meeting transcript</a>). South Carolina Public Radio, reading the contracts, reported a different schedule: $1 million on or before Jan. 7, another $500,000 within 30 days of that payment, and about $964,286 a year in years 2–15 (<a href="https://www.wssbradio.org/news-from-south-carolina/2026-12-15/six-data-centers-now-planned-for-spartanburg-county?_amp=true" target="_blank" rel="noopener">WSSB/SC Public Radio, Dec 15</a>). Both may be describing different pots of money, but no county primary document posted so far settles which amount is due, to whom, and by when. Still checking.</p>
+      <p><strong>2. 2027 water and sewer rates are now on Spartanburg Water's own page.</strong> <strong>RECORD:</strong> Spartanburg Water now publishes its 2027 rates. For a typical 5/8-inch meter using 5,600 gallons a month, the utility says water rises about $1.75 a month inside the city and $2.95 outside, and sewer rises about $1.99 a month (<a href="https://www.spartanburgwater.org/water-sewer-rates" target="_blank" rel="noopener">Spartanburg Water, Rates &amp; Fees</a>, checked Jan. 1, 2027). The Dec. 8 board minutes behind the vote are still the missing primary document, so the vote itself stays Still checking.</p>
+      <p><strong>Your one action this week:</strong> Watch for the county's confirmation of the first AIB payment this week. If nothing posts by Jan. 7, that silence is itself worth a records request — draft only, you send it.</p>`
   },
 
   /* Meetings and deadlines, in date order. date = YYYY-MM-DD (used to fade past items). */
   meetings: [
-    { date: "2026-12-25", dow: "Fri", label: "Dec 25", time: "Holiday",
-      html: `<strong>No regular trash pickup on Christmas Day</strong> (also none on New Year's Day, Fri Jan 1, 2027). See the shifted pickup days on the <a href="https://www.cityofspartanburg.org/163/Recycling" target="_blank" rel="noopener">city's Recycling page</a>. <span class="ok">Checked Dec 8, 2026</span>` },
     { date: "2027-01-04", dow: "Mon", label: "Jan 4", time: "6:00 PM",
       html: `<strong>School District 4 Board of Trustees</strong><br>Woodruff High School, room 130, 1501 Cross Anchor Rd, Woodruff. (No December meeting.)<br><a href="https://www.spartanburg4.org/departments/school-board/school-board-meeting-dates" target="_blank" rel="noopener">District 4 meeting dates</a> <span class="ok">Checked Dec 9, 2026</span>` },
     { date: "2027-01-05", dow: "Tue", label: "Jan 5", time: "5:30 PM",
