@@ -70,5 +70,23 @@ window.CC_UPDATES = {
       html: `<strong>School District 5 Board of Trustees</strong><br>Duncan Elementary School unless otherwise noted.<br><a href="https://spart5.schoolboard.net/node/3677" target="_blank" rel="noopener">District 5 2026-27 meeting dates</a> <span class="ok">Checked Dec 9, 2026</span>` },
     { date: "2027-11-01", dow: "Nov", label: "2027", time: "Date: Still checking",
       html: `<strong>City of Spartanburg municipal election</strong><br>Which council seats are up, the election date, and the candidate filing window are <span class="chk">Still checking</span> The Mayor and council members serve staggered 4-year terms (<a href="https://www.cityofspartanburg.org/316/City-Council" target="_blank" rel="noopener">City Council page</a>).` }
+  ],
+
+  /* Local church events open to the public. Source: the church's own website only.
+     Weekly events go first, then single dates in order. end = last day, YYYY-MM-DD:
+     the page hides an item after that day. Leave end out only if the church gives no end date. */
+  churchEvents: [
+    { dow: "Every", label: "Wed", time: "9:30-11 AM",
+      html: `<strong>Food Pantry and Free Medical Clinic</strong><br>St. Matthew's Episcopal Church, 101 St. Matthew's Lane, Spartanburg. Open to anyone in need every Wednesday, rain or shine.<br><a href="https://stmatthewsepiscopal.org/need-help" target="_blank" rel="noopener">St. Matthew's food pantry and clinic page</a> <span class="ok">Checked Jan 2, 2027</span>` },
+    { end: "2027-01-27", dow: "Wed", label: "Jan 6-27", time: "6:00 PM",
+      html: `<strong>Wednesday Night Dinners</strong><br>Episcopal Church of the Advent, 141 Advent St, Spartanburg. Dates listed: Jan 6, 13, 20, and 27. $10; $5 for ages 4-12; free for ages 3 and under. Reserve by noon on the Monday before.<br><a href="https://churchofadvent.org/wednesday-night-dinners-reservations-2/" target="_blank" rel="noopener">Church of the Advent dinner page</a> <span class="ok">Checked Jan 2, 2027</span>` },
+    { start: "2027-01-06", end: "2027-03-03", dow: "Wed from", label: "Jan 6", time: "10 AM or 6 PM",
+      html: `<strong>Women's study: "He Speaks to Me"</strong><br>First Baptist Spartanburg, 250 E Main St, Room 201. Eight weeks, Jan 6 through Mar 3, with no class Feb 17. Free to register; you buy the book. Childcare is $15 per child, by registration.<br><a href="https://fbs.churchcenter.com/registrations/events/4074910" target="_blank" rel="noopener">First Baptist registration page</a> <span class="ok">Checked Jan 2, 2027</span>` },
+    { start: "2027-01-10", end: "2027-01-10", dow: "Sun", label: "Jan 10", time: "3 services",
+      html: `<strong>Welcome Home Sunday</strong><br>The Purpose Place, 105 Southport Road, Spartanburg. Services at 8:30 AM, 10:15 AM, and 12:00 PM.<br><a href="https://www.mytpp.org/welcomehome" target="_blank" rel="noopener">The Purpose Place event page</a> <span class="ok">Checked Jan 2, 2027</span>` },
+    { start: "2027-01-13", end: "2027-01-13", dow: "Wed", label: "Jan 13", time: "5:30 PM",
+      html: `<strong>Wednesday family meals resume</strong><br>Westminster Presbyterian Church, 309 Fernwood Drive, Spartanburg. $8 per adult, $2 per child, $30 family limit. Sign up by 6:00 PM on the Monday before. Church office: <a href="tel:+18645854186">864-585-4186</a>.<br><a href="https://www.wpcspartanburg.org/" target="_blank" rel="noopener">Westminster Presbyterian website</a> <span class="ok">Checked Jan 2, 2027</span>` },
+    { start: "2027-02-12", end: "2027-02-12", dow: "Fri", label: "Feb 12", time: "6:00-9:00 PM",
+      html: `<strong>Night to Shine</strong><br>A free celebration for people with special needs, ages 14 and older, with dinner and dancing. The Hangar at First Baptist Spartanburg, 101 N Liberty St. Guests and volunteers both register ahead.<br><a href="https://fbs.churchcenter.com/registrations/events/3993841" target="_blank" rel="noopener">Night to Shine registration page</a> <span class="ok">Checked Jan 2, 2027</span>` }
   ]
 };

@@ -157,7 +157,8 @@ details summary{cursor:pointer;font-weight:700;color:var(--g800)}
     <a href="#links">7 · Helpful Links</a>
     <a href="#filing">8 · Filing &amp; Session</a>
     <a href="#involved">9 · Get Involved</a>
-    <a href="#open">10 · Open Questions</a>
+    <a href="#church">10 · Church Events</a>
+    <a href="#open">11 · Open Questions</a>
   </div>
 </nav>
 
@@ -555,9 +556,22 @@ details summary{cursor:pointer;font-weight:700;color:var(--g800)}
   </div>
 </section>
 
-<!-- 10. OPEN QUESTIONS -->
-<section id="open">
+<!-- 10. LOCAL CHURCH EVENTS (the list is in data/updates.js) -->
+<section id="church">
   <span class="secnum">10</span>
+  <h2>Local Church Events</h2>
+  <p class="lede">Meals, services, and gatherings that Spartanburg churches have posted for the community. Plans can change, so please confirm with the church before you go.</p>
+  <div class="card" id="churchlist"></div>
+  <div class="card soft">
+    <h3>Is your church hosting something?</h3>
+    <p>Send us the link to the event on your church's own website. We list events from that page only, and every church is welcome. A listing is not an endorsement.</p>
+    <p><a class="btn share-link" data-subject="Church event for Community Connector" href="#share">Email us an event</a></p>
+  </div>
+</section>
+
+<!-- 11. OPEN QUESTIONS -->
+<section id="open">
+  <span class="secnum">11</span>
   <h2>Open Questions</h2>
   <p class="lede">Things we are still checking. If you find the official document, that's a wonderful way to help: <a class="share-link" data-subject="Community Connector tip" href="#share">email it to us</a>.</p>
   <div class="card">
@@ -1054,7 +1068,8 @@ render();
 (function(){
   var U=window.CC_UPDATES;
   var ml=document.getElementById('meetlist');
-  if(!U){ ml.innerHTML='<p>Meetings could not be loaded. Please check the <a href="https://spartanburgsc.portal.civicclerk.com">city meeting portal</a>.</p>'; return; }
+  var cl=document.getElementById('churchlist');
+  if(!U){ cl.innerHTML='<p>Church events could not be loaded. Please try again later.</p>'; ml.innerHTML='<p>Meetings could not be loaded. Please check the <a href="https://spartanburgsc.portal.civicclerk.com">city meeting portal</a>.</p>'; return; }
   [].forEach.call(document.querySelectorAll('.upd-date'),function(el){ el.textContent=U.lastUpdatedLabel; });
   document.getElementById('briefdate').textContent=U.brief.date;
   document.getElementById('briefbody').innerHTML=U.brief.html;
@@ -1066,6 +1081,11 @@ render();
     var body=m.html.replace(/<\/strong>/, '</strong>'+badge);
     return '<div class="'+cls+'" data-date="'+m.date+'"><div class="date">'+m.dow+'<br>'+m.label+'<small>'+m.time+'</small></div><div>'+body+'</div></div>';
   }).join('');
+  /* church events: hidden after their last day */
+  cl.innerHTML=(U.churchEvents||[]).filter(function(c){ return !c.end||c.end>=today; }).map(function(c){
+    var badge=(c.start===today&&c.end===today)?'<span class="when today">Today</span>':'';
+    return '<div class="meet"><div class="date">'+c.dow+'<br>'+c.label+'<small>'+c.time+'</small></div><div>'+c.html.replace(/<\/strong>/,'</strong>'+badge)+'</div></div>';
+  }).join('')||'<p>No church events are listed right now. Please check back soon.</p>';
 })();
 
 /* ---------- "Email us" links (address assembled here as a light spam guard) ---------- */
