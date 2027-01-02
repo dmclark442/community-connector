@@ -8,7 +8,7 @@ Live site: https://www.thespartanburgproject.com
 ## Files
 
 - `index.html`: the whole app (one page; no build step).
-- `data/updates.js`: the parts that change often (the brief and the meetings list).
+- `data/updates.js`: the parts that change often (the brief, the meetings list, and local church events).
 - `UPDATE-INSTRUCTIONS.md`: the rules every update follows.
 
 ## How updates work
